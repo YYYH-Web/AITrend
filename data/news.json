@@ -1,7 +1,15 @@
 {
-  "updated": "2026-11-29 15:43",
+  "updated": "2026-11-30 04:43",
   "source_note": "Google News RSS",
   "items": [
+    {
+      "title": "GS Group Breaks Ground on 1.2 GW Donghae AI Data Center",
+      "summary": "",
+      "tag": "aidc",
+      "source": "shattered.io",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPallIbWV4Z2VReEVmdWJwN1pSM25FV2o5OU9BaFZIbkdCZlB2Mi00b3JjalYxZ1JPWk8tMU9XQnJkVTN4R0wxSGRUbjdvYTV4UFVOUWtiallqR1FxTGtfTFFSUVpUNGdrc0ZuR2gyekZRaTRkaVAzUEF6TnVUR3hoM3U0ZFJpYzJuR2c?oc=5"
+    },
     {
       "title": "GS lays first stone of Asia's biggest AI data center campus",
       "summary": "",
@@ -11,12 +19,60 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oN0JaWWpmNnZkSVkwOWJEd2xQZEpaNkVUelYtLVpGNVBzR3VIRFBSc2t3SVpld3ltNGtQemdZVUFpSVgxZ1ZOU3R6NFhfY0hnS3ZYMXhtUQ?oc=5"
     },
     {
+      "title": "GS breaks ground on 30 trillion won AI data center in Donghae",
+      "summary": "",
+      "tag": "aidc",
+      "source": "Korea JoongAng Daily",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcGs4WlJfMFFLck1aV0Nqemd1SmZNZTRaaXg0bkc2a3hnMXZXQk5wUlVyaVpTRlc3VEFTSFByN0pvTG9pSG9ueGVCa1VlS3RXai0wbFNpRnRxLUUtbVp0RkVQQUE4NE5jSk8zYWFrclR6cURoWlFpQW5EN0F4NFI1SVJaSlpyRUd6LTV6OUVTYlJ2TW9KUVpERlJDVk01TmRyeXBkRnJfU0ZYU3lXWmF6TDY5NWg?oc=5"
+    },
+    {
+      "title": "Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That’s Good News for Micron",
+      "summary": "",
+      "tag": "aidc",
+      "source": "TIKR.com",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSExkbzh5NkJjVTFjaG9BMllKTF9OS3pnMElzVXZNZ1lwREVsTG04YTJIQWFacEpsOTdJQWQya2w1SXlTNElBeTRjanllU1gzbmFHT2hjZ0hISnhCN3BWcldvakNGSFVPQW0zMFJIY3hERVRRa2FscXFoTHYxSVpBZGQ0Q0l5LWlnT0pXOHMwU0cxbDJ6R2xPM3dUTVVOYzU2aDRVTUVhYnlpemJ3eExlOHRYUUlOUXo3WHhZa3I1TEpiQThiVl9tdzVzbHVNZXYyRHNFOW9BaFVfZ2J5eF9KcUM0blhWV09oaFJaZ05BNHk?oc=5"
+    },
+    {
       "title": "HSBC's Three Peaks: The Case for Rummaging Through the AI Wreckage",
       "summary": "",
       "tag": "aidc",
       "source": "The Dark Side Of The Boom",
       "date": "2026-11-29",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ1NZbEhFVkQ3VlFTbXVxcG95c0xXS2M1czNIYTVVczNVaGp1TWlub2dlMUNZcDJfQkRKZ1dKbGNTeFVnVDd0ZGxXS3E2YUxxcFBlX3c0cU9YM04xYzVUTlI4N285eFZWSXJXU1Bzd05SRm9LNkdqMGVNbTJqNEMwMzNRbXJZZlRVTzM4bA?oc=5"
+    },
+    {
+      "title": "Anthropic: The AI Model Moat Is Here",
+      "summary": "",
+      "tag": "demand",
+      "source": "UncoverAlpha",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5"
+    },
+    {
+      "title": "Anthropic's IPO Broke Records, But Should You Buy ANT Here?",
+      "summary": "",
+      "tag": "demand",
+      "source": "Forbes",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW5OUmN1cncxYWF1UHVlaHVxUy1oaklaTG1uYkZmT3pzYkdmSVhNMWN4LU8yM01kcHdaSmhMaVhTMWpIckZRMzQ3dFNxc2t3d1JvU0x5dWdzeUxFckhXMUlOcGdUZUZJc3hmVUowU3p1eXBHcVBoNENENHA0emtaV1NiQjJ0Q1FsOGdydWExSm1aY2RKTk9xYXY3QVMteHVVWGtiVVJZSktsVzBS?oc=5"
+    },
+    {
+      "title": "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown",
+      "summary": "",
+      "tag": "products",
+      "source": "TradingView",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNM2V4X0Z5cEhXMVRpcW1OZG5RVUZxNXRfc3lYcnotb1R2ZDlfYTI1LUR4d2poU2xyTGN4TGlveU1HSXFzYkExQWFjUzhRYzVYdmZEcFRVMEx2V18zTlJ0OGJiaHpNZS0xZXYxNmR6YW02YU1XNUpUQ0xLZk5HWVQ1UWZsM3IwMUMtV1kzc01LU0dmQXhELXEybUZDMVJSSkhPaVRjNDhvSWxSRWVQNlM0dE1VZkVLV05qTWFmbWNNQXM0V3o3NHhNTUlCNHpIdUxYUjByQ0pLRnVJVjNjU0pyOVhENFk2NnUwdGJUQUNPQ1h5eVpjQW05RVViSkN3OEdqUnBWWEQzVHZXd0d2RWpJRTlfcXcyd2ZBQkdBWF9kNA?oc=5"
+    },
+    {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "summary": "",
+      "tag": "apps",
+      "source": "Reuters",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5"
     },
     {
       "title": "DATA CENTRES: Alberta May See ‘Gigawatt-Scale’ AI Data Centres Under Construction This Year",
@@ -75,20 +131,28 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tekhILTA2X0ZUV3dNOEJYWXN2WHdCaXRUYUJ1UTVnV3BHZGFZM19GcHFDc05wSXJYaDdCRlR3T3pzNURtWTVzU243ZTlXUQ?oc=5"
     },
     {
-      "title": "美FCC放行SpaceX百萬顆衛星 打造太空AI資料中心",
+      "title": "日本發電龍頭招商 AI資料中心直供電",
       "summary": "",
       "tag": "aidc",
-      "source": "Yahoo股市",
+      "source": "短新聞SHOTNEWS",
       "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOQjV3UUVjQ0hXUDhkTVlHS2g2bGFJUnVOZTNWdC1zMFFIRmxOMUFtejdUWno1NlREa0J3WE9OdVZ2aFJhQmVyU3lNZWZZaVlGcXFQTzgzc1JDd3ZMTmdTa3lwOW9kSUUzZVNFU1FILXI4dDZZdEJDZ0ZBWlFjMHdZTl9mLVhPUHRIbnBDb3pzeXlnWl9HV0NLM2RCVWhHdE02TnVrRzlodWlzWFVnWkowUG4zVkhuV1VTNXlmc1pGMHJHSm5oRW5ObVdHeklxeVRTZmlVZ1pEaVF1SUVFUFhsRmFSQ0hyQVh1bi1jRGhuMklHT1MwaWR6d09sSHgtX200djB2aDZXeVpBbFJ6bW0waV9nd0JiYTFrbUl0QnpzOVEzcDE2MWNaT3plTQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RTnRQSlhoWVNxcUUxWE1NOXpvLTJDWnpiMWxMbTZDcnpGQ0NGUDZpeHotenl3aWVWOWhxcG9rbnM0eU1TSmQyNGZFNTFzbHJVVmN3TQ?oc=5"
     },
     {
-      "title": "HBM4 Price Forecast: Up to $5.50 a Gigabit in 2027",
+      "title": "Prediction: These Will Be Anthropic’s and SpaceX’s Stock Prices by the End of 2027 (Hint: Both Are Buys)",
+      "summary": "",
+      "tag": "demand",
+      "source": "Yahoo Finance",
+      "date": "2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYkJ6OE5SZzhpS3hhbzFyeVdVTEk4dnp1djA1ZzA4UWdkb3VBNm95eFV2UFFZeXRRVVd4X01LN3oteTYwVE1McHpweWoybWMtUlhSMmNvalZmN29hV0JVb2swSGxQeEdwdklnb2UweU9remQ3S0ZJdDNDc1JfMU5ZM1FNbVZ2eHl4dlhtVmkzMFdockFsN0VadUNjMVVrTEtaMFRQLUlKLXE?oc=5"
+    },
+    {
+      "title": "Nvidia Cuts Vera Rubin HBM4 Bandwidth 13% [2026]",
       "summary": "",
       "tag": "products",
       "source": "shattered.io",
       "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDhfR0ltTVF6TElmT2o4QV9GaHp2OTVBREcxZlh1d3pGYzlkUmZxdk1BLXZNa0I2TXBCQ25FZnJaTy1zd19oLW5kT2h4TjB1bmxRZzEzUzVsSHFYSHM1a08tc3AyWUxkMG9KUFk2dXJEYVcwdDJCNThXNjZiY1RNSEdncWFXQ1Yyczh0UE9IMl8?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeVZsUmtIcW13R3VxOVJOT2s1Qm9fRUgzcF9VNGFIUjdpc3JYbXZjRmVWUmtPcXJCVTZ2TDVTS3RKbGlyWjNhYktOOHprazZ0TXBiZ2I0Z3ZCeHpCRGVfMG9CSFc3WWxyN1RfZC1oMll3QjVaeXpCc2VCdlA1TTlNNTItSFJ3UQ?oc=5"
     },
     {
       "title": "SpaceX turns to Apollo and Goldman Sachs for record Nvidia GPU financing",
@@ -113,14 +177,6 @@
       "source": "semivision",
       "date": "2026-11-27",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWTZpV1dsemszTmpTNG9iOEM0cUNHaUZmVUtUYWRDSWNhd1Q1Uk42R0VRbnlHMUpYaXd4dHV0WVNDMXlTdUxIdjNYRDNHaG1FU1FzVk14eHNaX3hhY2pQcmxibmVzRU9MS082UXNMVmNjTUd2ajF6M0RteVBPbHUtZHhB?oc=5"
-    },
-    {
-      "title": "The $3 Trillion AI Gold Rush. Telecom, Start Selling Shovels!",
-      "summary": "",
-      "tag": "products",
-      "source": "Sebastian Barros Newsletter",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzN096N1dtRUlHZHVoS1p1WHdmTWZqcmlPWlF2b1pmODJMNnJvd05tOER5M3RuZ1duc29UVGZpUGpfODFCVTcyOFNLYTMzbElWVFpMVVBGN2VYekVIamcyZjFwLUNmVmJrd2ZTNXdlTTNDdjRQcnZEVC1KX1Nnc1E?oc=5"
     },
     {
       "title": "Xpeng humanoid robot makes 'ominous' public debut — as co-president says it will hit homes in 'one to two years'",
@@ -171,22 +227,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YSlBBZHdGZWM1VHFwWUo3SEdsc20wUWxUeFJUZDh5b1NuTnJYX2Zrc1EyN0c4S1Zhd3EtSWhNazNGM2NKV1oyMmV0SFlaaWFPODUxcTlSYkxCOHZ2S2c?oc=5"
     },
     {
-      "title": "Anthropic Cloud Marketplace Revenue Hits 48% [2026]",
-      "summary": "",
-      "tag": "demand",
-      "source": "shattered.io",
-      "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTDcyS3F0MnJLQTVMcVFGMlFZczRfRDYzSzN2T0xMRURtZldnX3NVTkhkaTlVbUpERTVvMVJfR3Y4TGJ1eTVEU0RNWDFKM01DcWJKcHpvUmdKRWJqLUlaVk9OeV9SR2E1eW5OekFGTzJLZUpmbEZNdkhXYkdrbXhQQkVfckpOOUphblJ1RjJxbw?oc=5"
-    },
-    {
-      "title": "5 Interesting Learnings from Anthropic at $17 Billion in Quarterly Revenue: $5.4B Added vs. $6.8B the Quarter Before, 900% NRR, and $895 Billion in Compute Commitments",
-      "summary": "",
-      "tag": "demand",
-      "source": "saastr.com",
-      "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTXQwZFNiOUJqZHp0Y1RwalhkME5IRkpSSWl5a3h1ZlUweVhONjZuYXdYamdSaDFEMTVsRFFTS2ZjRkNqajhYTlRyWTRSQllIVWY1cHpMVmo5SmR5MGJuVG40VzkwTFlRRUdTQTlKUHIzX3VXby1SSW1GbHJheEY2Z2pmbFl3aTJ3aU9sc3BONkJ4cEdhWi0takFsWnhCdEpSU0s3Qk9YRkowX2lXYjhXd0h1azdMMnhjVTBXLVhxQy1ENXQxSUs3aG15Y0hhV29VNEpfSHJkTDJjN05kQ0ttSDlmSU1heFlIek44N1Z2VQ?oc=5"
-    },
-    {
       "title": "I'd Buy Anthropic Stock Early — but Only If I Liked the Answers to These 3 Questions",
       "summary": "",
       "tag": "demand",
@@ -203,20 +243,20 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQ2x2SFI0OHRtU0ZaeERXUjRPOEdaOW4xVHlsalFlcC1ZbU9nZjFjUzNLd01KUUhfMXhZN0JtZkVsQ3hHSF96X0dmaXVodWN4WFVJTkFhend0bHNjVUpuVHNqbHpUWGNJbFR2ZmVteDExSDA5dDVyYXFyU2pIVDh6WHBfRFNrSzRvaklIMnRhSWNuVkpFWW5DYnBlR2l2Qm1CbFItODNHcW5IME5VajdZR2hCZ2NoV29MOXZfemYzdW5KVjhwd1ZSZDFWMjVTX0dLSmd6cklsRndjWU1VcXNvWU4zcS1aVTJ5UHNTMzJTQ0J2SXFzdmNLNW53?oc=5"
     },
     {
-      "title": "Nvidia and AI Roundtable Funding: Morningstar Identifies Three Stress Scenarios",
-      "summary": "",
-      "tag": "demand",
-      "source": "Oninvest",
-      "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN2hTb0J5MFdpX1FXbU14VFJnbXY5cVp6RGY2YmtMUEtYcjJOOWtzdjJtYUpreTk4RmF1cXBYdURKcTF2U0RiSzNBTGpfM2ZxV0NucDZzWl9uLWhOX29GbEkteDEwSE9RVnlfSEpaak1INzhDZGFUZnpERHc2WXZCSXEwbTFxd2lJSW9vTXV2V1U5SWxjY3pENGxDYXhNbkxZbTdTUVl0aDFGeHZ6YlY4?oc=5"
-    },
-    {
       "title": "Compute rental prices soften, Neocloud stocks plunge collectively — is the GPU business hitting an inflection point?",
       "summary": "",
       "tag": "demand",
       "source": "BigGo Finance",
       "date": "2026-11-26",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84dkNlUjd0N29sNEZSMnFVOHBFbFVDQWdWQ1g0UmpsaE9yWTkzZzhCZ2k5VnVSN0FBQk5NdFZ1UHlUV0plenAzOUZfS1MtV1BMZmV5T1RpTWpDcWFMU1BwNEZycUNUWXZuUTlmMTlRSm9IYXcwRnc?oc=5"
+    },
+    {
+      "title": "Nvidia and AI Roundtable Funding: Morningstar Identifies Three Stress Scenarios",
+      "summary": "",
+      "tag": "demand",
+      "source": "Oninvest",
+      "date": "2026-11-26",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN2hTb0J5MFdpX1FXbU14VFJnbXY5cVp6RGY2YmtMUEtYcjJOOWtzdjJtYUpreTk4RmF1cXBYdURKcTF2U0RiSzNBTGpfM2ZxV0NucDZzWl9uLWhOX29GbEkteDEwSE9RVnlfSEpaak1INzhDZGFUZnpERHc2WXZCSXEwbTFxd2lJSW9vTXV2V1U5SWxjY3pENGxDYXhNbkxZbTdTUVl0aDFGeHZ6YlY4?oc=5"
     },
     {
       "title": "DS&G Targets the Vera Rubin Era, Unveils Full-Stack Liquid-Cooling AI Infrastructure Strategy",
@@ -251,28 +291,12 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1BINks3MVZUQ1BqeGk5azVmcm9QaFpCY001LVlOVVpvRW1SdG9xNlBENG5hLXFRamhpS0o0anNBZWU5ZzJaR2k5b0JFc2FRQ3djY3A2LTlaOW5sSFhWdGEzdHRyQzg0S2h2aVJMNWlzZE40UUp4RV9yTzN0RmdoaFpQVnJBRHZDOVNLadIBkgFBVV95cUxObzFMRk80QVkxUUIxdDFGSXdab01lX2xZTjhab0pRUXpzbTA3XzNJQXhYVjdJZVhIQU01a3lJNjdVeFcwTko1MC1Cak43aEtZakI3bVpOVjB5Q2JqTXVQRGo4NmtYX3QzVGNDczJHT09lRC16R0dOTTNUUDRWUGl2LVhZeHNtVHppemJlNjJuWVd6UQ?oc=5"
     },
     {
-      "title": "Xpeng Says Its Humanoid Robot Will Cost the Same as an EV",
-      "summary": "",
-      "tag": "apps",
-      "source": "Bloomberg",
-      "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmZTTk1adlJuZ2Z4cWtfeUxQNUdqLTRYeGtWdkpRb1ZmYmxxWVJqS2QtSy02ckpxZDAtODZwckFrZ2tTRTh2cTJnS0NQbXVXQ0p2ZnBPVDZPazhKODdKUVNZT3BzNlRWZmVsRDNMMVFOeENULUkzQkFjM3VKZ2gzUVBCYzhMLXVUdWVJS05jekNFdHR3UC1Qb2NRR1p1OFJ0Q2NzTjJES193UzJo?oc=5"
-    },
-    {
       "title": "Goldman Sachs Sees 52 More GW of Data Center Power in 2028. These 3 Stocks Look Best Positioned to Cash In.",
       "summary": "",
       "tag": "aidc",
       "source": "The Motley Fool",
       "date": "2026-11-25",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRktaYmhQY01zQl9EU0ZaaXJxaUVDcTF3NHpXdXZfRUJUN2ktVmpSaWtPbFVjZk9iU2dUZnByVXFteUV5RmxHTEUyM3U1c1FRVzlPREE4VGJqSEp6MWo4T28teWlWT1hDTjBmYVFwYlI3eGEtdDc4UkdIUWUtdUdOandURzJlWWo4SlJ0VFlBVTlQbzNlUlUzaUZRMlZ1SExMaXRoYlJmZ2F4c0RKNHJ3SmRHbkdJTHkzc0lBQ1ZuUG1sd1FMZ0hoN2lqUlRmZjV3U2N1enh6anJYN1cyLTRDYUZR?oc=5"
-    },
-    {
-      "title": "Goldman: 52 GW of US Data Centers in 2028 Lifts Gas Demand",
-      "summary": "",
-      "tag": "aidc",
-      "source": "shattered.io",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZkRZYzVEQnhHX1ptSTBJYkZWQ2c4NVNXX2NNZU14QjJlWkZsTzNkVnd1YnFOc2g1WC1EWUJYbG1FeC02OS1xOXQ3WFdYczlUdHN3eUtnbjZhWEpuYTUwdlRCVlNJMm11OExqY01SZ0dtUEhxenFqU3FmQlpxOGhrWnVsb0NfREU?oc=5"
     },
     {
       "title": "Analysis: Hyperscaler Earnings Takeaways Q1 2026 – The $700 Billion AI Arms Race",
@@ -297,30 +321,6 @@
       "source": "自由財經",
       "date": "2026-11-25",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BbGhMdC1oaGU1cjZHMkd5LTB6eE05WUl2eFpZZ2s0SjB2WF9QVUViV2NlWnRXUFVVaFVPVkpyU0kzWUhLeGZ1aHV3N3VCUjktSVJJb2dNMzREYndpaGpN0gFkQVVfeXFMTnhKS0xzQTBXN0w4QTRURkJFelo3WUZfakxJa0pNMkxPVnc0bk9JQ3JOTTRyMTRtNWh3UVFIYWFCWU5SekRaTXNHVUduQ2QxR3BXZ3FCYXYya3ROVVBzaFpDdkp1Tw?oc=5"
-    },
-    {
-      "title": "大型銀行加速拋售AI資料中心債務以分散風險",
-      "summary": "",
-      "tag": "aidc",
-      "source": "台視全球資訊網",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMkV3dE9JUUJjYVUwRWFxVGM2Ym00SzN3RDEwREVjU0pSdDJILXY2NzhkaXFRTHp1cWY1b2FGNElvUGlOUFZMb0E0ZENuZXo0RktoVzJMSjhrbExDbmxrS1d0RThoYTExRVZwYUNVN0pvUzN2LWhINmVJRmRDc0ZmcGduV21HaXVWc1JRWHpIQ3A5QQ?oc=5"
-    },
-    {
-      "title": "Anthropic Has Plunged 30% From Its Peak. Here’s the Price at Which I’d Buy.",
-      "summary": "",
-      "tag": "demand",
-      "source": "Yahoo Finance",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeW82TDQ4MGpMbENqQmlFN3hDdHZ5ZUtIQlYxTHExM0tlTkQyQXh2c0wzQ2Q0WXlRV1BJbmMwZ0ljb0RuZTRGUGtKYW5NUHY0TXIxdWxraDRkdld5S1J1MWJXM1VFNTZ6TENjck5rSGh6X1gyZ2hNWEJDNV9XV3NkNmtwRUVaSGFQcE4zUEJhUjNNVW1FamFfMFA3eGY?oc=5"
-    },
-    {
-      "title": "Anthropic's slide tests Wall Street's lofty bets on future AI profits",
-      "summary": "",
-      "tag": "demand",
-      "source": "Reuters",
-      "date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZE1sRHlKd3Y1aUpqaUVpeFQ3QjFmX191blVmM1gyS0hidW81RjFjSXJjQndnODAwQU9qb3VkYkJfZ3ppYzdBQ1J5cTRUaDMzamxvZVNsYzB6RUpiVzd2RlhxV2hKaDRjTFdhamRKZ3g3MXZDY1c5c3NMalpmc09aQ3JnNGEyQTR5NG85OW9VTEE1NW9md1VKdFYxeTlnbWNjd25UcjVwamhDX1pIaXc?oc=5"
     }
   ]
 }
