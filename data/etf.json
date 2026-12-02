@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 10:40",
+ "updated": "2026-12-02 11:06",
  "etfs": [
   {
    "code": "0050",
@@ -8,10 +8,10 @@
    "type": "市值型",
    "ok": true,
    "stale": false,
-   "fetched": "2026-12-01 10:40",
+   "fetched": "2026-12-02 11:06",
    "source": "Yahoo股市",
    "holdings_date": "2026-10-01",
-   "industry_date": "2026-11-21",
+   "industry_date": "2026-11-28",
    "holdings": [
     {
      "name": "台積電",
@@ -67,47 +67,47 @@
    "industries": [
     {
      "name": "半導體業",
-     "weight": 70.88
+     "weight": 70.64
     },
     {
      "name": "金融保險",
-     "weight": 9.94
+     "weight": 9.12
     },
     {
      "name": "電子零組件業",
-     "weight": 6.14
+     "weight": 6.96
     },
     {
      "name": "電腦及週邊設備業",
-     "weight": 4.08
+     "weight": 4.31
     },
     {
      "name": "其他電子業",
-     "weight": 3.86
+     "weight": 3.78
     },
     {
      "name": "通信網路業",
-     "weight": 1.95
+     "weight": 1.98
     },
     {
      "name": "塑膠工業",
-     "weight": 1.25
-    },
-    {
-     "name": "食品工業",
-     "weight": 0.46
-    },
-    {
-     "name": "生技醫療業",
-     "weight": 0.42
+     "weight": 1.33
     },
     {
      "name": "光電業",
-     "weight": 0.42
+     "weight": 0.45
+    },
+    {
+     "name": "食品工業",
+     "weight": 0.43
+    },
+    {
+     "name": "生技醫療業",
+     "weight": 0.41
     },
     {
      "name": "航運業",
-     "weight": 0.31
+     "weight": 0.3
     },
     {
      "name": "油電燃氣業",
@@ -115,13 +115,13 @@
     },
     {
      "name": "其他產業",
-     "weight": 0.07
+     "weight": 0.05
     }
    ],
    "assets": {
-    "股票": 99.79,
-    "債券": 0.14,
-    "現金": 0.07,
+    "股票": 99.82,
+    "債券": 0.13,
+    "現金": 0.05,
     "其他": 0.0
    }
   },
@@ -132,10 +132,10 @@
    "type": "科技型",
    "ok": true,
    "stale": false,
-   "fetched": "2026-12-01 10:40",
+   "fetched": "2026-12-02 11:06",
    "source": "Yahoo股市",
    "holdings_date": "2026-10-01",
-   "industry_date": "2026-11-21",
+   "industry_date": "2026-11-28",
    "holdings": [
     {
      "name": "台積電",
@@ -191,31 +191,31 @@
    "industries": [
     {
      "name": "半導體業",
-     "weight": 82.91
+     "weight": 82.3
     },
     {
      "name": "電腦及週邊設備業",
-     "weight": 5.68
+     "weight": 5.91
     },
     {
      "name": "電子零組件業",
-     "weight": 5.21
+     "weight": 5.76
     },
     {
      "name": "其他電子業",
-     "weight": 4.16
+     "weight": 4.02
     },
     {
      "name": "光電業",
-     "weight": 0.99
+     "weight": 1.0
     },
     {
      "name": "電子通路業",
-     "weight": 0.54
+     "weight": 0.52
     },
     {
      "name": "其他產業",
-     "weight": 0.49
+     "weight": 0.29
     },
     {
      "name": "通信網路業",
@@ -223,8 +223,8 @@
     }
    ],
    "assets": {
-    "股票": 99.51,
-    "現金": 0.49,
+    "股票": 99.71,
+    "現金": 0.29,
     "其他": 0.0,
     "債券": 0.0
    }
@@ -236,10 +236,10 @@
    "type": "高股息",
    "ok": true,
    "stale": false,
-   "fetched": "2026-12-01 10:40",
+   "fetched": "2026-12-02 11:06",
    "source": "Yahoo股市",
    "holdings_date": "2026-10-01",
-   "industry_date": "2026-11-21",
+   "industry_date": "2026-11-28",
    "holdings": [
     {
      "name": "南亞",
@@ -295,69 +295,69 @@
    "industries": [
     {
      "name": "金融保險",
-     "weight": 31.24
+     "weight": 28.89
     },
     {
      "name": "電腦及週邊設備業",
-     "weight": 18.99
+     "weight": 19.54
     },
     {
      "name": "半導體業",
-     "weight": 14.76
+     "weight": 15.76
     },
     {
      "name": "塑膠工業",
-     "weight": 8.28
+     "weight": 9.16
     },
     {
      "name": "通信網路業",
-     "weight": 5.87
+     "weight": 5.68
     },
     {
      "name": "航運業",
-     "weight": 5.57
+     "weight": 5.56
     },
     {
      "name": "電子通路業",
-     "weight": 3.23
+     "weight": 3.2
     },
     {
      "name": "其他電子業",
-     "weight": 2.93
-    },
-    {
-     "name": "食品工業",
      "weight": 2.89
     },
     {
+     "name": "食品工業",
+     "weight": 2.75
+    },
+    {
      "name": "電子零組件業",
-     "weight": 2.38
+     "weight": 2.62
     },
     {
      "name": "水泥工業",
-     "weight": 0.74
+     "weight": 0.72
     },
     {
      "name": "鋼鐵工業",
-     "weight": 0.71
+     "weight": 0.69
     },
     {
      "name": "橡膠工業",
-     "weight": 0.61
+     "weight": 0.63
     },
     {
      "name": "電機機械",
      "weight": 0.45
     },
     {
-     "name": "其他產業",
-     "weight": 0.44
+     "name": "運動休閒",
+     "weight": 0.4
     }
    ],
    "assets": {
-    "股票": 98.21,
-    "債券": 1.36,
-    "現金": 0.44,
+    "股票": 98.39,
+    "債券": 1.26,
+    "現金": 0.35,
     "其他": 0.0
    }
   },
@@ -368,10 +368,10 @@
    "type": "高股息",
    "ok": true,
    "stale": false,
-   "fetched": "2026-12-01 10:40",
+   "fetched": "2026-12-02 11:06",
    "source": "Yahoo股市",
    "holdings_date": "2026-10-01",
-   "industry_date": "2026-11-21",
+   "industry_date": "2026-11-28",
    "holdings": [
     {
      "name": "富邦金",
@@ -427,23 +427,23 @@
    "industries": [
     {
      "name": "金融保險",
-     "weight": 54.12
+     "weight": 52.68
     },
     {
      "name": "電腦及週邊設備業",
-     "weight": 17.52
+     "weight": 18.15
     },
     {
      "name": "航運業",
-     "weight": 7.81
+     "weight": 8.25
     },
     {
      "name": "半導體業",
-     "weight": 6.11
+     "weight": 6.31
     },
     {
      "name": "建材營造",
-     "weight": 2.53
+     "weight": 2.55
     },
     {
      "name": "其他",
@@ -451,31 +451,31 @@
     },
     {
      "name": "文化創意業",
-     "weight": 1.76
+     "weight": 1.74
     },
     {
      "name": "紡織纖維",
-     "weight": 1.59
+     "weight": 1.6
     },
     {
      "name": "電子通路業",
-     "weight": 1.24
+     "weight": 1.32
     },
     {
      "name": "運動休閒",
-     "weight": 1.14
+     "weight": 1.09
     },
     {
      "name": "其他電子業",
-     "weight": 0.93
+     "weight": 0.92
     },
     {
      "name": "電子零組件業",
-     "weight": 0.81
+     "weight": 0.87
     },
     {
      "name": "橡膠工業",
-     "weight": 0.61
+     "weight": 0.62
     },
     {
      "name": "數位雲端",
@@ -483,12 +483,12 @@
     },
     {
      "name": "其他產業",
-     "weight": 0.4
+     "weight": 0.42
     }
    ],
    "assets": {
-    "股票": 99.6,
-    "現金": 0.4,
+    "股票": 99.58,
+    "現金": 0.42,
     "其他": 0.0,
     "債券": 0.0
    }
@@ -500,10 +500,10 @@
    "type": "半導體主題",
    "ok": true,
    "stale": false,
-   "fetched": "2026-12-01 10:40",
+   "fetched": "2026-12-02 11:06",
    "source": "Yahoo股市",
    "holdings_date": "2026-10-01",
-   "industry_date": "2026-11-21",
+   "industry_date": "2026-11-28",
    "holdings": [
     {
      "name": "台積電",
@@ -559,23 +559,23 @@
    "industries": [
     {
      "name": "半導體業",
-     "weight": 93.53
+     "weight": 93.25
     },
     {
      "name": "其他產業",
-     "weight": 7.29
+     "weight": 6.47
     },
     {
      "name": "電子零組件業",
-     "weight": 2.44
+     "weight": 2.92
     },
     {
      "name": "電子通路業",
-     "weight": 1.82
+     "weight": 1.72
     },
     {
      "name": "通信網路業",
-     "weight": 0.87
+     "weight": 0.81
     },
     {
      "name": "其他電子業",
@@ -583,8 +583,8 @@
     }
    ],
    "assets": {
-    "股票": 93.14,
-    "現金": 6.86,
+    "股票": 93.87,
+    "現金": 6.13,
     "其他": 0.0,
     "債券": 0.0
    }
@@ -596,10 +596,10 @@
    "type": "主動式",
    "ok": true,
    "stale": false,
-   "fetched": "2026-12-01 10:40",
+   "fetched": "2026-12-02 11:06",
    "source": "Yahoo股市",
    "holdings_date": "2026-10-01",
-   "industry_date": "2026-11-21",
+   "industry_date": "2026-11-28",
    "holdings": [
     {
      "name": "台積電",
@@ -655,44 +655,56 @@
    "industries": [
     {
      "name": "半導體業",
-     "weight": 43.21
+     "weight": 38.54
     },
     {
      "name": "電子零組件業",
-     "weight": 35.74
-    },
-    {
-     "name": "電腦及週邊設備業",
-     "weight": 8.46
-    },
-    {
-     "name": "塑膠工業",
-     "weight": 6.08
-    },
-    {
-     "name": "其他電子業",
-     "weight": 1.47
+     "weight": 34.0
     },
     {
      "name": "其他產業",
-     "weight": 1.33
+     "weight": 16.91
     },
     {
-     "name": "通信網路業",
-     "weight": 1.18
+     "name": "電腦及週邊設備業",
+     "weight": 10.33
     },
     {
-     "name": "光電業",
-     "weight": 0.25
+     "name": "塑膠工業",
+     "weight": 5.66
+    },
+    {
+     "name": "其他電子業",
+     "weight": 3.03
     },
     {
      "name": "金融保險",
-     "weight": 0.01
+     "weight": 2.76
+    },
+    {
+     "name": "通信網路業",
+     "weight": 1.93
+    },
+    {
+     "name": "航運業",
+     "weight": 1.27
+    },
+    {
+     "name": "文化創意業",
+     "weight": 0.23
+    },
+    {
+     "name": "光電業",
+     "weight": 0.21
+    },
+    {
+     "name": "紡織纖維",
+     "weight": 0.18
     }
    ],
    "assets": {
-    "股票": 98.64,
-    "現金": 1.36,
+    "股票": 85.3,
+    "現金": 14.7,
     "其他": 0.0,
     "債券": 0.0
    }
