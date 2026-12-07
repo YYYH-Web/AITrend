@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-07 04:44",
+  "updated": "2026-12-07 16:37",
   "source_note": "Google News RSS",
   "items": [
+    {
+      "title": "NTT Eyes Partners to Chase 3-Gigawatt Data Center Growth Target",
+      "summary": "",
+      "tag": "aidc",
+      "source": "Bloomberg.com",
+      "date": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWMtTjdJd0wxcG52Ri1FMUE4eGhXRktOb19fcHZITUQwbmt5MEI3OG5ueURtVmxhc3JyUGdzakloS2lULS02aU4tQS1XS2JSZG1LcHBZUDEtYkVmZTBNT2NuMHRjQTRQOU10dWU5a3ZFWkMwZmI4SnIyMk1FdVl6eGJ3T09NX2NTbjZRQ1NDRXhMbXBkRDZFWVNoQVhFb2ZFMEtsVGw4WTM0MS1xc2dsOXRoQWk?oc=5"
+    },
+    {
+      "title": "南亞再攜手韓國 LS Electric 搶攻北美 AI 資料中心重電商機",
+      "summary": "",
+      "tag": "aidc",
+      "source": "經濟日報",
+      "date": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kNHFNMzZFRmZ4UlhvRERmLXZyUFNkcVRMWVp3Z2xtZ1loc3FXUzFmOHRkdHF1QlhmaHBXRi1XUVV6T2pnODlqbTZ5emFtT2dvVmtJUmo4NUVyQdIBX0FVX3lxTE5Jc1A4a2FuM0ZQZDd4VTlmSGhpdjIyaXFqMFhmYzVWN3ZLNGMyTDZzWHFFTXZTQTJVNk02cjJaTzM5V0ozQWg4MmpweUxhOGhaS1hsYVMzLVZqMktDZmlR?oc=5"
+    },
+    {
+      "title": "NVIDIA CPO Test: 15°C Cooler, 10% Lower Latency",
+      "summary": "",
+      "tag": "products",
+      "source": "shattered.io",
+      "date": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1lEUXZNclVrSElISW9CZ21udWJwOERZLVRMbmJ4ZWFZSDlvTWxMbWFIUXJEWVRzd0dkemhjY1k2U0MwRVNTM2RRNl82Q3VGSmdTSXV3SmJSSmVKaXc4NkJHdExJVjVaT2lxR2J6OWdLRFVCY2JDTm8zYkpMZHktdjdlVEgzalFMb2JmUjA4UXhPUFg2V3g4d25FZjkya1FXbjE2WHln?oc=5"
+    },
+    {
+      "title": "DATA CENTER INSIGHT – The New Infrastructure Race in North America and Why Communities Don’t Want Them",
+      "summary": "",
+      "tag": "aidc",
+      "source": "EnergyNow.com",
+      "date": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSUhwTXlvWGxvT25Vcl9qSG5DNm1kbTJiSEtVVXRyLW9TazRaVllKNmMtQm84YVNqRzNYa1R6ZlY2dmtWVlpVaGhGRThlVEdqalJYUm1IWE1aUVBhOEdGTUxJRDZ6Q0ctYmRNVWplcmJqZXpTSXVOdkZ6a0Z0bS1YY0k0UlRfVVBvS2poaV92N2U4RnRuQ0JoMTlIYzRpNXRIdU9LTElHZ19qM2tITjAzZzhfOXVCMXJpd21heTNfQkNjQ1lRaEhjT3B3?oc=5"
+    },
     {
       "title": "AI資料中心電力荒，「光的高速公路」崛起：50兆韓元矽光子市場，三星、SK也搶進",
       "summary": "",
@@ -11,12 +43,12 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsaW0wOXBwTDJXX1dYaDVsbWlpbzBLRkFNaVFIbzl2UTdfY1ZnNENPYWhPcGpkYVdDOS1MSWVCY0Uza2hWS2ZhWlN0ZnA1QzR4TWVMNnhLVklhYVVtbGdSZkdCWXdmcThQemJYZzdBZWJxeTZueFZVdHZB?oc=5"
     },
     {
-      "title": "AWS bets on AI security safeguards and lower costs to accelerate enterprise adoption",
+      "title": "Lancium, NVIDIA partner on gigawatt-scale AI factory campuses with NVIDIA making strategic investment",
       "summary": "",
-      "tag": "apps",
-      "source": "ET Enterprise AI",
-      "date": "2026-12-06",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTWNoVEEtQ0xUU1ZKVEl6YXY4SnlOTGxzN0UwT3hIQXFOM3l3aUZvR1dZYjV5dmV1RGVCWXJiTER1ZFR5YThsZ1lqbmwwSXBXQXJoSnB4TTVMZWtLMW1CSXFsbDI1MkJwWTdVT3E2ODZDVWxGc0ZoWFJNTHhQSW1IYWgzMTZWTmtqeHVYRGhDQlVBYXZZR2NhYllzcmYwUm91ZW4tZDhOaVlzTlU0RExMNzQ3WEx0WkQ3aW9EamtmQklqTHFkZFlaZUh1OVZITGdudWtuM3JXcldSQmhYNVdmdWR5RXU2bEwyXzk1dGRtMNIB9AFBVV95cUxNLUhZRGhvbWU5OVJKT0N1WmJEMk1CUFJ1TmlFbFQ5MmNJcHJPa3RTd1ZMb243V0NRdFBMZ0hyOTdUZVZINmZWNE1Ka2U2Wk9XMWo2eFdpd3V0SnhmV0p0YmtjT0FrQlg4LXlxN1RLbDZnSkcyVG11SjlldS1jcFpZZHZtYnhqdEVCVUpaZm9OUXJEcG83cDZ5bXdpNi1kS08teUMzaGhhaUQ0VDFYMlF1OGpxOEV2QlJrNVFrc1JvQUUtZ2lqXzhIdmtiYnZ5cnozWWV5ME9laG1tZ3pKUVlzQjQ1bmthZU1UTkZYQllqdUJoSi0t?oc=5"
+      "tag": "aidc",
+      "source": "Daily Energy Insider",
+      "date": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSVc1dWY3VzU0ck5XTlp1Q1RFU0lVREFPdGRlSkd0c21ZSmEtN0I4ZGxZeVBpYVgxX1IwTWMxWVlNZS1LX3NsNWl6Wm9WUFNnVXo4T2l1c2hwaE1vU2xiOHMyQzA2SXYtdHd1YkRDTktETFE4eHFDRlVKMkp4XzV3OU9EZFZiNGltNHptX2tZdS1aZjhxWTRSSTB2MV9pemRLRVk0NWxPU3piU2YtRFptRExSU2pDMUw0UWxwT1B3ZWdNX2ZTVGMzQkU2MGt0Um8wejBwTVBvRjdvbWROVlpMYw?oc=5"
     },
     {
       "title": "Epoch AI Rankings Show Two Operational AI Data Centers Now Exceed 1 Gigawatt of IT Power",
@@ -25,6 +57,14 @@
       "source": "MLQ.ai",
       "date": "2026-12-05",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWlFZWmJHdmdPRnRfUXNKNWlXWU1LdFlhc1NPR1BzN1k4M01XMGdITzI5Wl96TUgtSEZvWDBUNVJXMW80SjQxX0VoYkNvSVlKeHg1YXh0MTBBQnN2SjZnLVp2Wm5peHpFd3V6enZmdEU2M2NOYzNmSHFCQU82LW9sUk1yekttaFpFclpJLW9VNXlHVlloTFVNVkIzMGRyQnQtWlBmdW5wdmdaNVhEUnc?oc=5"
+    },
+    {
+      "title": "The AI Earnings Debate Has Moved to 2028 — and That's Where Things Get Interesting",
+      "summary": "",
+      "tag": "aidc",
+      "source": "The Dark Side Of The Boom",
+      "date": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYklqemFDSVpxbFpUUGxHRUpMR0tIQm1tT0Q1Uk8zRzdzUFZ2clpRSS1Rcm95YmdvbDBoUW1UeW92UGFHY3ZLbkU3ZGhlS0FJVkwyLXlVSXJJYm1leXhrejl6WnZ1aTM5OUNJRHl0ZUpDajNqSVRvanZ2ZFdVRnZJN2JR?oc=5"
     },
     {
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -51,20 +91,20 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYU9qWUc5R0c1TkFodXZaR3l3dDQ4b1pGcW00SDNucUNfUFl3ZVJwMWNrREg3VVBpRUxZZEFOS2xVNm5NcEt3b29OZ2dJc0RYWFVIeU1qTUpQbEJoX3RiMjNKUV9FWkZha095VUhyU3M1M3hpTkZXSFhKMnJLbU9tejkwWm4tMGlIeUdocWJaVmx5elZoMEpRX3NKRDZSem1S?oc=5"
     },
     {
+      "title": "Equities Outlook: Weighing AI’s Potential Against Emerging Risks - Janus Henderson Investors - Commentaries",
+      "summary": "",
+      "tag": "aidc",
+      "source": "Advisor Perspectives",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYUNfS014Z0MzYWdWdjZMSGJieHdYZ1V1dUJZb0Y2QTlTM0dsYkZrTkNOOHB4WU9YMFBrS1NESkcxWFVUWDF6R0M5VWJzbTM5T2xNd1dFWlFjM1NWYlR2ZXZQS3Y4YmtVVEgzT19rU1hPRlVjV3JVckt3cHM4dnI2X2k3cDNXQmVMUl81UzZNaE5HQk12YmZaQ2I5RGE?oc=5"
+    },
+    {
       "title": "歐洲資料中心調查：AI資料中心搶電，接入歐洲電網平均要等6.1年",
       "summary": "",
       "tag": "aidc",
       "source": "iThome",
       "date": "2026-12-04",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13NXc4WENEOTZPTmtuNTU1RlZnRlVxeFNqX0tDS1UwdTdyalNXTzdqUTBlT2ZvQ2pFSlZ3LVVMei1yYVVWYU1lUnJCRUJIUQ?oc=5"
-    },
-    {
-      "title": "太空資料中心是什麼？SpaceX 百萬顆衛星獲 FCC 核准，昇達科、華通等台廠誰真正受惠？｜產業熱話",
-      "summary": "",
-      "tag": "aidc",
-      "source": "永豐金證券",
-      "date": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxNR1l0cFh4TTJKOWx5Y3lTX09vMkJFYjFlTGVpQzZabnlOR0lEZ2t3dDZxRHFzSnYzaEJiRFRFbVNQOUpBcUlhd3JfSzJiclJiZ0RxdG9mLVY5WnhhUFIxM1B1UDlDX1U0ZHJFNkFSUWUtUU9oVjdybUtKbnhKYl9NaDF6cWdSdTBQUU9COFRWMGxCNkw2MlVsVmM5SDQ2YmJkcmVDY1hxSjB3bkg2cUVGLWg3d3RIdHZlTlR2RGVMZ1dueFVpQ21neHlaNThONlRrWnJyUnVBV1lmcHllczlqTGttRFh4Z3RybF9pOVVkVlZJZlg1aEZvNlF0cWhmbXhSYWdaTXhIOFo4a3BQQ0xKX0g0bGJ2R3IydUwzRF9zd3Bva1ZNSi0tWjBpV1RDbld4MjFEMmM4NWNUV0tlckRQcG1sN2ZuV2lnMzV1NFEwRndlMGh2Q1JCS2kxSEUzdXQ2MWJVYlVDWW5rdnBKc2UxM29hQlFGQzljaE1mamdNWWQ0NU91ckxUZFd0MW9ZS240Z0Z0azFJYXp1dXh0bi1IcERxQjNhLXh1RjlTSG1ScjJyRmJRU0JaTzRYODBIdDhHTThPTXAtYTlIQ2YzdWp2MDNCa2I2NW12ME5nTU1ucDYxRmR5clpMbkxQQlR2Ulp5UEhRS0haYmJBZ0M2LS1zMk5LY0h2cnFoY0xqaVdDRXltRWM2Ry1id3NIMy1aaWdjc0xyTTBiSTVmY0U?oc=5"
     },
     {
       "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
@@ -110,7 +150,7 @@
       "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
       "summary": "",
       "tag": "demand",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-04",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5"
     },
@@ -155,14 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQREpGMnZTUXNtYUljaHg0dlBKR01tQnZjTFNCVGlXdkdoVFJHSWw2a1pwSmY1TVFXNjJjR1JoQnBhdHZKemdsQjR2eW82MF9oUnhkczNIVHRsM2ZWTU1OSDNZNVpMY1djMS1lZUJpM2FNcFAyNVVlempnMnNGVFJCSmVibFVKSmpzN2VLNWh2ZjVsbzNoV1V0bWR3MA?oc=5"
     },
     {
-      "title": "Celestica (TSX:CLS) Stock Forecast & Analyst Predictions",
-      "summary": "",
-      "tag": "products",
-      "source": "Simply Wall St",
-      "date": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GVFBMclc2bHpFTzdLMkFtZTgtMDZERThyeHZUMVpNU0dFTTNJZi16dE5obW55UTFuMEZ4YjVaNmh4LUFDSW80a0J1QW00WVBKTlZwZ0wzai1PVDNQMzZQYW9EZGEzQmcwWHdqR3NRUWVJSE5ERXNj?oc=5"
-    },
-    {
       "title": "Selecting the right infrastructure for enterprise agentic AI",
       "summary": "",
       "tag": "apps",
@@ -195,28 +227,20 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wZVNzc2JfNVdTUEthaUdZRFNsU0V3SGVsMUpCVFcxNDdBcERRUUQ2S3NxbFpyY0d2R0NVcWllWVV5NmZoaE5JeE01RVlzeUVNcXY3M0FKVVNNY1hyX01QeU9weHYtdlgtLTkxUUdncw?oc=5"
     },
     {
-      "title": "美國AI資料中心放緩 東元轉攻變壓器、配電盤與東南亞AIDC",
-      "summary": "",
-      "tag": "aidc",
-      "source": "DIGITIMES",
-      "date": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVGR2a3RVUVhCRW5QZTk1UDZzNjJxcTJQUUgzOTJxbU5LUEpXUWY1RFZTcnBWUnZmMlI2cnJWNnlkOS1jZDRvT0dpZy1TNnFOMnVhTWt5SkYyY2ZUeUh4UkdvQUM0TUpjT2JCd01Zb0tWZXlwQ2ZDcUxJcFZyZkU0MDJWMy1zOUQ2WXJ4bDJn?oc=5"
-    },
-    {
-      "title": "AI資料中心搬上太空要多少電？馬斯克新計畫點火 台廠從太陽能賺到光通訊？ | 科技產業 | 產業",
-      "summary": "",
-      "tag": "aidc",
-      "source": "經濟日報",
-      "date": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hX0gxU29qZGQ5cTRRNFN0SmliT21IMFlKMVpZdzVCcGNIR2s2OFFwX0VEOHJsQXlrRUlZbTNzNFpqN2d6ck42QnVMeGEya3VHR09halhnZGxxMEU?oc=5"
-    },
-    {
       "title": "電網還沒到位？AI 資料中心走向先發電、後併網",
       "summary": "",
       "tag": "aidc",
       "source": "TechNews 科技新報",
       "date": "2026-12-03",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcVdUanZBTUxiUkhwclpmNVpudFVzNWFJb3V6WTJSUmplRGtJTGc3RjdwX3FsU25LYnFaS2hOY2VqRENBcHB5cHVTX0t6cnVhRnNJUTNDX1RERXpMX2NzMHRKbTY0ZHdfTjREeHJUbGp3WmxoZUQ5RjMyX3VacVBlMENtVVo5alV1?oc=5"
+    },
+    {
+      "title": "美國AI資料中心放緩 東元轉攻變壓器、配電盤與東南亞AIDC",
+      "summary": "",
+      "tag": "aidc",
+      "source": "DIGITIMES",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVGR2a3RVUVhCRW5QZTk1UDZzNjJxcTJQUUgzOTJxbU5LUEpXUWY1RFZTcnBWUnZmMlI2cnJWNnlkOS1jZDRvT0dpZy1TNnFOMnVhTWt5SkYyY2ZUeUh4UkdvQUM0TUpjT2JCd01Zb0tWZXlwQ2ZDcUxJcFZyZkU0MDJWMy1zOUQ2WXJ4bDJn?oc=5"
     },
     {
       "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin Instances Now Generally Available",
@@ -259,28 +283,20 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80MlQ1SGVLMTZqQldIdWhVRkhTM3VuUC1ZQ2tpNHhlc24wTUc0TXRCZ0FpYmJlcDRUdnNhSndtaTVHbjRKaUh3WDJTdFZ2VnhxQnpyTXpBbk9RV0VvblBrZVJTczA3cEdFMjZtekJYLUVUb19VS0M2YmFnQkI?oc=5"
     },
     {
+      "title": "Meta Joins Walmart, Shopify, Stripe to Back New AI Agent Standard for Business",
+      "summary": "",
+      "tag": "apps",
+      "source": "Channel Insider",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzZJRWVUdGgxVXZ0dU83QThNdV9WejZ2cU1aRFNJS0cwOU15QzREaUstckp6YmxnLXpZS0NtWUVYNVNxbmt2ejZjZlZLb01uNC1PcUdtV1pDSmd6ZTVETzhsQzRBNURKRjNuOWpiTEJpS1hrRWRYQjAtcjk5M01HWXV3RlFDY1kzcmthLVJB?oc=5"
+    },
+    {
       "title": "nexos.ai builds partner ecosystem for enterprise AI agents, adding Oxylabs live web data",
       "summary": "",
       "tag": "apps",
       "source": "StreetInsider",
       "date": "2026-12-03",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTzJXR2l1S3JWOVIwRVZ6NWR6aFBEY2FwX0J4WVhPazFfdG5tcF9iR21MMTQwbzNfVWRXeG1iU3lORW5rYVFyTXlpVWh1Ml9vaFROUkxlVkMxWUc2Q0ZxVjA5X0RDcm1OOTJPSDNmWFphSUIzdXFoaGZkVkhKOFpaSndUaHhSamgwVUdrYVhkWWcwTWMyN3cwb19WSG56a0VZWlhYTXp4NHFReE9SYWhBckdHV0dQd2V2NjZ3SjBwaVpvVjZ2R0JmNElNNTRXUWppRlZ1RU9JZTUzMlNJUE4yTEF6VQ?oc=5"
-    },
-    {
-      "title": "Caterpillar’s 2-Gigawatt Data Center Order Brings a 2027 Execution Test",
-      "summary": "",
-      "tag": "aidc",
-      "source": "Yahoo Finance",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVN2aW8wbldaRXJNNEZNVHlNWHFqU0VNRXVzV1I5YmZJNUxQckVhY19XazdDaUN5MXhTY2NGclhhd0R4SHAtdjJtRk5rdEQ3OHBRU3VadTg5WWxRZGVBVlg0ZzlfY3FRN0JOU3JaOGlTSXlpbTVMc2VhSUF4eUpVWXBtU1dKOFpLRWVDcGJpUWZfRnh6czdEdnhVc2gxWUk?oc=5"
-    },
-    {
-      "title": "SpaceX's Memphis AI computing center connects to TVA grid; Musk says nearly 1 gigawatt of new power added",
-      "summary": "",
-      "tag": "aidc",
-      "source": "BigGo Finance",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HV1FUSVVtQVNNLVNxYWtmTFp2SkRsZVpveFdIRWtWQ2VveW1lcmZQeTF4eVNqbWZvVkJFcWJhYzhURWdrUDIwSmk3NUwyb0d3YTBNOENjM3BlaVRDYk1FeGJGSXMtV0N4TlBWT1pSdFpWU0ZaRGc?oc=5"
     },
     {
       "title": "Hyperscalers Spend 38%-53% of Revenue on Capex as Investors Weigh the Payoff",
@@ -299,28 +315,12 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlNqc0dmU0R0TEp3aE1QT214S1VQWjJDYzItaVo5QTFuQnpCUHBOYjhfMlBoeHZyZGFtNE85VjYtVkpOaks1c1Ftd19vLXo2ZHZVLS1FeHlueWsxVi05TFFLQWo0Q0JRQ2Y1bmppSVUwM0xtNmpKZ0p6SnpRZEpCeHJXZDkxZnlwdUktdlZhc3hGeWxwOHozRUMxRlozdlJMSjc0dkUzZVcwRmZ1d1E?oc=5"
     },
     {
-      "title": "Chip P/E Falls to About 10 as $4T Vanishes in 6 Weeks",
+      "title": "太空資料中心是什麼？SpaceX 百萬顆衛星獲 FCC 核准，昇達科、華通等台廠誰真正受惠？｜產業熱話",
       "summary": "",
       "tag": "aidc",
-      "source": "shattered.io",
+      "source": "永豐金證券",
       "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeTdFVFBEbmVQWFdjd1NQUGlJWmpGcEVpZk8zckQzcDdpMEZRS09tWGNNQXlRcFoyVlIxUzJVR3FCZU1jRHhNUFRYanZ2anQzb1FfaUdlYTRldlYtVWlvV0ZBSEFGUWg3RmJxRkF1MkhVX240OEJGZDNsaDl4ZVRBVjlqVlI5UzRyZmRvb2RRZkFFRU5I?oc=5"
-    },
-    {
-      "title": "Perché CoreWeave e Nebius hanno aperto in calo mercoledì?",
-      "summary": "",
-      "tag": "demand",
-      "source": "TradingView",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlOERDa3N1c1RkcVdMZWhUX1dIc2ZwNHRfTXJrMGRNNjBqMktMcU9mbXEyQkFiQWZIakR4bFlEMEFLUU16bHEzUmhUbXZiSUlZTUZHWHdqbjJDbDdLdXhBN0c2Slc3MlE?oc=5"
-    },
-    {
-      "title": "CoreWeave, Nebius and IREN Fall as Nvidia Tightens Neocloud Requirements",
-      "summary": "",
-      "tag": "demand",
-      "source": "Yahoo Finance",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3dtMDVVLVYxUFFOWW1qRGVZRlo0QTVTN0ZOcm55Vnp2dXVodjJ1djRWNm9HU3h0cEFMdTF2SXUtODZvVlRYZWhPUmVpeVQ2MnY0ZmNQNTloVmRFSDE0WHZPVkRodWVUUThTbWVMSkpra29SNnlBRGc0UFhKTFRncWRLY3FBa0QxVVZDTDNGcmR3elppMW80SEt2QTFGdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxNR1l0cFh4TTJKOWx5Y3lTX09vMkJFYjFlTGVpQzZabnlOR0lEZ2t3dDZxRHFzSnYzaEJiRFRFbVNQOUpBcUlhd3JfSzJiclJiZ0RxdG9mLVY5WnhhUFIxM1B1UDlDX1U0ZHJFNkFSUWUtUU9oVjdybUtKbnhKYl9NaDF6cWdSdTBQUU9COFRWMGxCNkw2MlVsVmM5SDQ2YmJkcmVDY1hxSjB3bkg2cUVGLWg3d3RIdHZlTlR2RGVMZ1dueFVpQ21neHlaNThONlRrWnJyUnVBV1lmcHllczlqTGttRFh4Z3RybF9pOVVkVlZJZlg1aEZvNlF0cWhmbXhSYWdaTXhIOFo4a3BQQ0xKX0g0bGJ2R3IydUwzRF9zd3Bva1ZNSi0tWjBpV1RDbld4MjFEMmM4NWNUV0tlckRQcG1sN2ZuV2lnMzV1NFEwRndlMGh2Q1JCS2kxSEUzdXQ2MWJVYlVDWW5rdnBKc2UxM29hQlFGQzljaE1mamdNWWQ0NU91ckxUZFd0MW9ZS240Z0Z0azFJYXp1dXh0bi1IcERxQjNhLXh1RjlTSG1ScjJyRmJRU0JaTzRYODBIdDhHTThPTXAtYTlIQ2YzdWp2MDNCa2I2NW12ME5nTU1ucDYxRmR5clpMbkxQQlR2Ulp5UEhRS0haYmJBZ0M2LS1zMk5LY0h2cnFoY0xqaVdDRXltRWM2Ry1id3NIMy1aaWdjc0xyTTBiSTVmY0U?oc=5"
     }
   ]
 }
