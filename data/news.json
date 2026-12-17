@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 05:16",
+  "updated": "2026-12-17 14:10",
   "source_note": "Google News RSS",
   "items": [
     {
@@ -27,12 +27,20 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnSEwyaXp6ZFpDeHNiSTBYdEk4cVkzc0VlSnlCM2NrUlpWcFYwZlBkcEs3M1oxSFZzMHhCMGNka3QyOXlPVER5aWJ4VjVFZlFVTUtULVYxVzhXQlpUQXU00gFkQVVfeXFMTTVuY2hEa2RZSGRLLUxNYXZCdzVqQk9UQlJHNWtqREFULUs3eGExeVozaW1MTEFhdUNFOHRIcUtKZ2N5TFRTY0RYQWNieWlIU21rYmttNG5DR2QzcEQ4OUxwTkgzRw?oc=5"
     },
     {
-      "title": "AI 資料中心用電擬課聯邦稅，美國新法案估 10 年徵收 4,410 億美元",
+      "title": "“U.S. Regulatory Pressure Closes Nvidia’s Wallet”: AI Infrastructure Funding Crunch Deepens as Expansion Gives Way to a Fight for Survival",
       "summary": "",
-      "tag": "aidc",
-      "source": "INSIDE",
+      "tag": "demand",
+      "source": "Economy.ac",
       "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQclJ5ZkwtQnhpSmNERThxc1J1Z0N5ZmVWTzNBV3FIeFE4cjJDZk5WRFZaWk1VSmcwQUdFdDk3U1RmbzVRRUhDQmJjeGJsR19lQkdQSk1RNGlxN1M0bVBhS2RGZkhhdUI1SFpfbThMeGFYWE41d1lnek5yU1VndTBaa1hHcGlya21yUFlrcTVB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ESW0xd3pjQ3h4NDRDdjAyS01kbHBZNXI3dEYzWUhsZElVM3RWTzN3dmpaTXVFelFUM2c0RWtOLV9nby1zYWthcE53SWpnbVBvdjA0LUNFRQ?oc=5"
+    },
+    {
+      "title": "Laser Chips and Custom Silicon: AI Is More Than GPUs",
+      "summary": "",
+      "tag": "products",
+      "source": "Live Trading News",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSDhiVjYyaE1VU0RCWVRXY1k3TGlvX3lkVThGbXBFX2lYU0owNnJ5T2dJNXRCdktDdzVDamZmWnlsckQyMUl0QTV1aXI0N2EteGNFaklLd2lQOVB0ek42X1dNYkY4eVFuODRIMExtOXVLQVEwOFNIQU9GOS02V0d1anktOENnbXdhaklj?oc=5"
     },
     {
       "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
@@ -67,6 +75,14 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQckE1bkJjeFA3emRybXgyMmNoQWZ1Y2J1Sk04WTlOVTJRbVA5X0M3YTdlUGg4VlFnTXZLVy11ekhxXzRMUVhfSzN6OEFBS3pkX2dFcTJFV3NCLTlYN0tUSGNXcFEySTBuQndUaTFFUXRZWFhZbWw1T3MxVEEwa2JkZWdVTEZPWWVib25HN2NTUFpXZ1BYc3dCaXgwV2k3amxIZ3VZNkRIdTZXdUE1Y21aQjhRLXdhQUZYZFgwZQ?oc=5"
     },
     {
+      "title": "Cambay Solutions Highlights Enterprise AI Opportunities Following Successful Microsoft Autopilot Webinar",
+      "summary": "",
+      "tag": "apps",
+      "source": "The National Law Review",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHdDXzJvYjNUUXVwVmZXeUNsWkc4cmN4Q3BNWkExQ3lSSjN2RXJlc09qNDZjb2tGYVdUSy01Mm9BLVQ4d1RTTDNEWGxraHpnejBCT3VUcnoyQ09PajJPWXJzV2x0VDlYcF8yWUpEb3VaOTBqTXl0cU1paXRKbWNDNHNxZVdzNExEaE84MHNlTU1abFQ2U2FJWjJIV3UwSlpOM1VvZk5yaURTbUc3aF8xaUZXeHVNT3c?oc=5"
+    },
+    {
       "title": "Applied Digital CEO Wes Cummins on the Next Gigawatt",
       "summary": "",
       "tag": "aidc",
@@ -91,28 +107,12 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iNGMxeTJ0Ni10UF9LdnVFZ1VUZWhrRzhiZGJpWjRmVGZua0N2QVlzeXdzMEQzTlZ0MVhPQ25KNlZfTUdxaTZLa3dKal9wWDA?oc=5"
     },
     {
-      "title": "Risks for Nvidia Have Increased Due to Neocloud's Financing Difficulties — Evercore",
-      "summary": "",
-      "tag": "demand",
-      "source": "Oninvest",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa25PMEd4RDB3Rmx2OF9Pd1BiTW8zWmJCa0xmcjZ0MjZMOUJubXN3djZ4MWhEUUhBVzJQQkxNalZESzVGa2wyVTd6Nld5YjEzemYxWGd4aEppU2wxTDFnd3RmY0ZTZDVQRzJBR0xadnhsaXdQLWJHdWJPRUVqdmFxS0FSX0dtbV9SMEkzWUVHUV9YeHFwYklfbUg5MFBJNjdaV1NXVWhlYlVjU3NUSTZuVmFzVQ?oc=5"
-    },
-    {
       "title": "New eBook From Mouser and Texas Instruments Reviews AI Data Center Infrastructure Challenges and Needs",
       "summary": "",
       "tag": "products",
-      "source": "巴士的報",
+      "source": "Business Wire",
       "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNVRhSWw4X1VxRklybUNfU3VqWE9iVEJSdnFqYV9oQUJEbk1QbG9jc3hjcjBndEZ5d1FiS0tOdUFiV1hqRHVzN2J6VVVmTTlBSnhYaGtfa3UtZjJOOGU5Q0FwbnpBa2lybHJFaWwwZ3ZFSGUtMFg2NURnRThUNUF0czJ3S0JMQVUxS0F3VEZPaG9BbmZzTnF4ZFlSQ1hIdWt1VGs2eVJwU0dpT01tUVU2QUVnME1yNWFkYk5lUllfOWcwQ2wxY2NvTG5oS2VsZlZDU253dWNsbFhpRnU4Q0cwdmljMEJVd0FYY2Zpaw?oc=5"
-    },
-    {
-      "title": "The Next Humanoid Robot Winners May Not Build Robots at All",
-      "summary": "",
-      "tag": "apps",
-      "source": "InvestorPlace",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzNYZHVFckhMNjlNUnBMUG44QlRZRHZ5T2ZHdFo3eHlWU19JZDJfM0FqQnNhNXZiXzBuamZaTEdlT05zaGdMT3VRUlB5WVNMRlFWWDlySnRSQXhiWjh3Z2NwSDJkd21PTVBLbkpQVjFDRUZCRXRja1pmREVSWHM4WThGcUx5aDdERE1qNE9WUDVhSlpzYzBXUFZCLWZjZF9UQ2thOFhB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTEJWZUdyWDRGZnIyNWdDVTZUVTZSWE1QN0NyempFU1Jpd1k0MkpSRVJnU1BzSHhaTWM4emlCTU5oX3Z3S21LRzFPc2lQR1Y1OEs4SGRodVVtd3VVRC1YNjRoYlBlOUlPTW96UlhfWkQydi01cWRHdDR5dEgzQk05YS1FVmVFRVhkN0lkZHd5a3FzNnk5R0lCYzRCUzFzNzJVbDlwU2U2UW80UlFhREVXRVNFSzBpME1BX05ieTgxTlJLWWI2U2ZTbm4xX3h0UGp1WEV5LVItSFlseDgyclFLNFVRMEk0OE1USnhpbkNCUnE?oc=5"
     },
     {
       "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
@@ -139,14 +139,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrakdUUU9qTEp1Mk5PbkVaQUstUmpnNGEzWjltZUhKWHpiQlFMTzlWMzJPd0d2czRpbG5pT3d0UkR4YkYzMmdoOGhGamRpYnpmUDRNNF9LZlRJMy1rdW9LTXhFbkZUdnRFZGJrVXh4OFVqSWdzbHoxTQ?oc=5"
     },
     {
-      "title": "AI agents in 2027: Major growth, scrutiny, and outages ahead",
-      "summary": "",
-      "tag": "apps",
-      "source": "CIO",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFN1ZG8tWnltb2pfaVc1VWdwVXAwNTU0NnhDYmh5YXBGVE56NGJfZTlua2FFUVFrdG1sV001azJRcXRmb0E3VjBtTXdHZjNvY0F2X0E1X0F3RF9LWUlLU2ltTF9NWjR4T01ZTWZmT0phODB3Z29Sa3U4N2pYTDI1Um1jLXRCSDM2YTNQR0lkRmhfMHdmQlo4MVlKLXZnM0k?oc=5"
-    },
-    {
       "title": "Huawei Cloud takes AgentArts beyond China to ease enterprise AI adoption",
       "summary": "",
       "tag": "apps",
@@ -163,14 +155,6 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2EwbVp2d21wY2NIc1l6RlBtSV9kRV9NYUtsM3FHNnZ0MTZjQ1FEbjRBNkk4MGJiVjJoUjl4VlZBeFJ4dzVNT1JBQ3lfNUlCTzgtN3lWanJaTmE3MjFzcUtrd0tneVhZOUh1aFF6MlVZajUwNTFnZng5bVRFY0dxendmRk1hSmZXRThCR3d2ZkNKTENLRDU5MjUxT1pmZ1RwcEs2NkVZNTdaTmFrQVZDZg?oc=5"
     },
     {
-      "title": "DATA CENTER INSIGHT – The New Infrastructure Race in North America and Why Communities Don’t Want Them",
-      "summary": "",
-      "tag": "aidc",
-      "source": "EnergyNow.com",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSUhwTXlvWGxvT25Vcl9qSG5DNm1kbTJiSEtVVXRyLW9TazRaVllKNmMtQm84YVNqRzNYa1R6ZlY2dmtWVlpVaGhGRThlVEdqalJYUm1IWE1aUVBhOEdGTUxJRDZ6Q0ctYmRNVWplcmJqZXpTSXVOdkZ6a0Z0bS1YY0k0UlRfVVBvS2poaV92N2U4RnRuQ0JoMTlIYzRpNXRIdU9LTElHZ19qM2tITjAzZzhfOXVCMXJpd21heTNfQkNjQ1lRaEhjT3B3?oc=5"
-    },
-    {
       "title": "Lai Unveils Taiwan AI Compute Plan for 2 Gigawatts; About 300 Megawatts of Data Centers Online",
       "summary": "",
       "tag": "aidc",
@@ -185,6 +169,14 @@
       "source": "Financial Times",
       "date": "2026-12-14",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybXNFOWhZcnJIbjA4SDVnSGp3UGtESUNTUUhnVHpDYWRxZXFnWGlaODdGRXdBZWwxRFE3XzRDMUdNTkF4QnNRUVJzUWYxckd5UGVMNTZzbHpJd3hQMGdsODZWalc5YjJ4QnNnbzdrREc?oc=5"
+    },
+    {
+      "title": "美國選民否決AI資料中心擴建 專家倡議科技業落實社會契約責任 - 商傳媒",
+      "summary": "",
+      "tag": "aidc",
+      "source": "商傳媒 - SUN MEDIA",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOdV9PUk5jYmtlbGtIVWhLekJHdThRZUxkVzE1RmZCNmxzNW9OZ3RMUmlJQnQzLVpHbTZ5aC0tVHIxNGg0SG15SVNoeW1MYnMwT1ZqeHAwanE3dGFaazNlT19jQU9HblZCdWo3eFFhamF4czZvd0RhUWxCalBRdGhmaXhSM2RVSms2Q1k0WU5ReERVanNpeGQyYlk4UFd1ZXZZcU1DX2g1cnU1YllET29VNmkwbEdxYms3NEItVG56SHdfenJKTllTTno3MG1uN2FGUFRsanNrZUJUSzRTb0tyUUtmc0lWOTY3amkzbTNVcnMyMXc5UjRWclktd1B5cjhNUjR3T2xVWVNKYzJFUWFBTDJpMDNkTW1QeGZvUktDNTdydWNSOEI0cDlDUl9nbXpqTU1Iai1Td3dWT3hUb0RmS0JKR0lMSUM5YUJodnNpV3RjNU5SVEp4eFhxWmM5Q2Qwd3NEUUVKdnU4Z3ZRaGpjN3NNb1NfNkJtTnR2a0tHOFFrY1Jab2JFZTMzT0wwdTN0MjlEWWVtTFQ4R2RTaFV3MldLS3F4cUxUSDBlTjlR?oc=5"
     },
     {
       "title": "OpenAI’s Fourth-Quarter Revenue Is a Disaster",
@@ -235,6 +227,14 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0pSTUdPdm5RM0VfY0dKN0lpSTV0MUFRWXNveGV1bU5TWFZBdXlfaVBJNXlQeEZDbmViY0lrZEwzYXBNNlI1ZWhOQS1DYXh6XzNHajRQcVFuem5BQTVyakk5U1J5T0xnaW8zWDI5ZnZNM0prNXd6ZnFJV1FjclI5QXdPek1RRVZzdW10c1BkNGV5TTY1OUY0X3lTeTdvZw?oc=5"
     },
     {
+      "title": "Coherent (NYSE:COHR) Stock Forecast & Analyst Predictions",
+      "summary": "",
+      "tag": "products",
+      "source": "Simply Wall St",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YZURfTkw5Smc3TjJkaE9lRTNUZWhjY2VrMFVmVlZxdHpLTXJybERxRmY3QzJCUHJUZGpLR0NKVDdIQV9VcDRoTlNSdERzUkd2dXlvMHhJZ2dVV0UyS1htenlpSTRwTDJRNUUzbVBlRQ?oc=5"
+    },
+    {
       "title": "Japan Photonics Electronics Convergence Technology Market |",
       "summary": "",
       "tag": "products",
@@ -251,12 +251,12 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNHYwTWdnMzlNRkRHRFE0QnVOcGRKLVVrUGZQLXZRZHpuSW5aaTFCcEFiZ3hRWW84R1dxeFJKQmtDSUZkM05mY3hwU0dhUlNCY3R4NTUydDJQOGZvWGxTeTBlRTBtVTVPbGEyR2V0UU1VdTM2WkZVdjg2NkpiT3RmVHdQaTdTaXI1cUNz?oc=5"
     },
     {
-      "title": "Galbot Unveils Full-Sized Bipedal Humanoid Robot",
+      "title": "The Next Humanoid Robot Winners May Not Build Robots at All",
       "summary": "",
       "tag": "apps",
-      "source": "Gasgoo",
+      "source": "InvestorPlace",
       "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0VvelQzWk9EaXNONk55ZHkzRWwtSDVxM1E4d0E4V1E2Wk1iZE1HYXB3VmlXUmtmcVFZR1N1ZllQOG9oZXpvcG44OW1jNnJuNm1KbTVsWW83cTh2UEs3ZUIyMGxnekdDS0d1VmotRFdweGtMUmMyZkJLVS1RMFl4TzVIN191UGlYWGVnUnBJU2NiMHY4MC05WjF3bEdIUU50ejhLWjF2UFFRLWxrTVE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzNYZHVFckhMNjlNUnBMUG44QlRZRHZ5T2ZHdFo3eHlWU19JZDJfM0FqQnNhNXZiXzBuamZaTEdlT05zaGdMT3VRUlB5WVNMRlFWWDlySnRSQXhiWjh3Z2NwSDJkd21PTVBLbkpQVjFDRUZCRXRja1pmREVSWHM4WThGcUx5aDdERE1qNE9WUDVhSlpzYzBXUFZCLWZjZF9UQ2thOFhB?oc=5"
     },
     {
       "title": "Today “Is the First Time” a Fund Manager Doubts AI Capex Estimates. Nvidia Holders Should Listen",
