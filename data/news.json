@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-19 06:13",
+  "updated": "2026-12-19 13:29",
   "source_note": "Google News RSS",
   "items": [
+    {
+      "title": "This time it’s different, just like the last time: What history tells us about the AI boom",
+      "summary": "",
+      "tag": "aidc",
+      "source": "T. Rowe Price",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmI1Z3FrN0t6VVViZUV2THpUU2dDcG5CUUwxeGpNaVJPYTZvNHlZNnpucDFLdml1bDBjSURqUkxEbk9sZnFlb2ZpUHgzRzhxYWdHcUdDaWZGMHY5M0tIbW5EQjJjZGMyRllLSEtKU1VjSEtyRjRKRjhGYkpVV0RheE84ZU9yaUZUa3M4RWowcXJBbnp3bmE3dGpSWFI3SW1uRjdtMw?oc=5"
+    },
     {
       "title": "Tronic and Hover Energy partner on self-powered West Texas AI corridor benefiting local landowners",
       "summary": "",
@@ -9,14 +17,6 @@
       "source": "The Des Moines Register",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQ25XSzY0R2VxNTBZNEdDZ3NXRDI0VTM5MUkwN3ZYRjFhSmV1R09oU3FXejdLa2ttbTFxZHczb2VJakR4THVkUS13ZjZVeUR3NHVJTUt2TmNPQ2tZcHRQa1JuU3B2RUZwWm51MXN1SzlEalA2YS1YT0gyMTBiTHVZRlJqeWphNlMtRWhiTDJ0ek5USVB6RzF6REp0ZmNLcHRIMHNESkJyMDR6VkVvd2hBTTdtSHJaYU44NXlndU1hbHhVM0I5ODdyNHYxdWtqV3lWTnlueHhfaWJDRS1SZENRb1hGR2lFcjhFR2JPNko5OFN2Zw?oc=5"
-    },
-    {
-      "title": "This time it’s different, just like the last time: What history tells us about the AI boom",
-      "summary": "",
-      "tag": "aidc",
-      "source": "T. Rowe Price",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbVhTaEdKLTlsSGdnbURmLVFqdldKYVQ5Tl9oWU4zeW1xczdZdUpiQ2pmRGlGNjU2eDNwa29Ra0ZQRHo4VDRJdENVZlRmXzI0VzIzYnRNOGhLWkVKdjZoRVVqQlFqSXZEcW9samFLclpHZFNNelVQMm5rRVNmM1RFMkxXRVpSV01sS1dIakJvU2hZMU1PbTMzcDlWdmdycjlUQnI0eUQ1dHBIWjdhZjhfMHRRVFFia2k5cHJwSnVCU0FudkFv?oc=5"
     },
     {
       "title": "AI耗水不能只看資料中心冷卻用水，新衡量方法揭露發電耗水占比高達7成",
@@ -59,12 +59,12 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd1NOVWV2YTJmRXduV3ExajVEQ1FjQmpVemFnLUVxemlLOGRwb3l1RUVaYktWb010SmltYUVvSzY2NFhKemoxcXBNTjdOMnp6R25mRWM2VzE5M1IwM3h5X3cyOV9BWTJZcHBTN0JiLXZxQnVVUzB3UDlJLW9MaWJkM0o1NlhvY2x4Nzc3ZEU4YjI1b1JkczBsaHR5V2hsUlB6TjBzSklYQnl4YXh2UUdnc3BlRUF4a3pZQTl5S0NMbmJTc2FYeElvdDAxR1ExS2pLMlh4M05jZzZMTjA?oc=5"
     },
     {
-      "title": "Student gives 'forgotten' lab robots a second life",
+      "title": "3 forces shaping tech in 2027: Personal agents, physical AI, human involvement",
       "summary": "",
       "tag": "apps",
-      "source": "ASU News",
+      "source": "TechTarget",
       "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0oyZjZNRkRkbzVTWGVleXhpQURUcXNxSUtsQk5RRHRlc1B6ek1mR1NZM3Z6QjNIMGt3QW5PSmJiY3kxck5qSmVPa3lhTUpoc0VFaGhXaGV1SFpldDljQTljcmZ6dDZiY0hjcUNNYmgyWWV4MkoyaGR0S3FyT2hsVlhfOU1saHF4blBTQUNfT0ZmbDRTZDhTMjFjUi1ERGct?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFF6UUJtU0dBaG4zN3VzTmIzdjFrd0o2Z3RJRXlhNzhMaFh4U0lSM3hjWWxmdENtQ3l4UWRxZmJOOEFuY285Rkh1Vm1vMUphV1prR3RhR2hPcDR4NUhfZW0wT3ZFbXVfeGozZ05kSWhQTW5tUzhFb2tBeDN1ZXo3LUFhUjFNel9kWTloMHMxbWdla1JLcDNYVzM0eEs1WFBEclRtcVVwZnY0T3AxTVByVC1B?oc=5"
     },
     {
       "title": "英國資料中心建設不足，恐危及國家安全",
@@ -81,6 +81,22 @@
       "source": "經濟日報",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iX2w5U1V4akI0NHZIS2d5QWZNOFgzcVNQOUpWRkdXWFFTMEVUV3FmYlRpM21lRHRGVk5hSWlJZXA3enU5blJmQWJEU3VvQXRJdERsWVdLOHlHd9IBX0FVX3lxTFB0UXp3Z05KWTFYNGI5UmNsNUJTVlB4QWpQYk9ON0R6WDdERC1LZ3RtbjFUU3Fxb0pnWUp1MDBDYjd1VVFOV0xXRmQ2ZXQ3SDdhMy12ZzhkQXA1Q1dJZEJB?oc=5"
+    },
+    {
+      "title": "Where Will Anthropic Stock Be in 3 Years?",
+      "summary": "",
+      "tag": "demand",
+      "source": "Nasdaq",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94elZLU1NVZjBEQk9LZzIwSHFvaXNOXzU5YklSa0pGVk1WeVRVLTh6NnFCQi1mcnZvUG1rUkRrWW5BM1VaWDJrWWxxaTVWeDFia0E4NEVLc3MyRkk3VGl2NldpVnpQTWtYZHQyN3prNGhWUi1hNUstcQ?oc=5"
+    },
+    {
+      "title": "2027 Will “Feel Like 10 Times This Year,” Says Anthropic Co-Founder Jack Clark. Here’s What Its Revenue Forecasts Assume",
+      "summary": "",
+      "tag": "demand",
+      "source": "Yahoo Finance",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORUhoVDFFQlI1bFY2cXJkYW9HSEhoOXBGNVdWV1ZYYm1iR1poRGJWZlJNYzVWR1hlejBLaEl3WDVZUkR1MzVhTzRMTmNENW41M0xPeGxsRzB0eGhTb3R0UzFoTU5uaWlKNXR5a2U1VGVtTlFBR3p6V092YmZIclJ2NUJqbi1VcUoyeFRJZXJ4aWM?oc=5"
     },
     {
       "title": "What Is a Neocloud? How AI Cloud Companies Like CoreWeave and Nebius Make Money",
@@ -113,6 +129,14 @@
       "source": "AI Weekly",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFJNbnlsSU5ZSFRxaDlzS1liWUR3NkZ5NWVRSEVUZXhMcmdMSmJibFBaWS1MbzAyWURaUGg3YjJBbGpSbGk2dTVLVUtjSy1kM3B3WEVVLVFyUmFCM3ZrRDdUZk5HZFk3WF9oOE1SM29QNC0zTExDTW01TF9sZlRVS1JIcUhPbm0yWmt1MDlaLTBMZw?oc=5"
+    },
+    {
+      "title": "\"This thing is not going to Mars\": Inside the turmoil at humanoid robotics startup Foundation",
+      "summary": "",
+      "tag": "apps",
+      "source": "Business Insider",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ?oc=5"
     },
     {
       "title": "Scaling AI agents for the enterprise",
@@ -187,14 +211,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0x2MTVIVUZJTTdJQ3RZT1c1LS04OUI3OXdyN2UzaTV5Y2loYVQwX0twVG10dnBLbW9IcmR4aTVkWFJ6QUFwLWF1QUNrNjEyTUZsbGl0eS1EOEphelVzMXdrNkN2d0Q2MFV6LWtXR1hhYXpielh3d21Zc1d5RXlsMXNuX1YzTlNBYlRrLVhsQmxKb0thc3J6ZWNibw?oc=5"
     },
     {
-      "title": "Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027",
-      "summary": "",
-      "tag": "demand",
-      "source": "Nasdaq",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTZCNkpRV2RlWHBoYV9tTWlpNi1QOTJENS1kc3d1MVU4RmNzRkhqR21wYkM0Q09CckxVMDN4RFFRUzZ0ak9qUEVEN3hDT2l0N1NhOTlFTllqY1EzM1Q2VVcxT2p0eFFsMUlob2h1Tk5hTHQyX2dCNzJyNnk4VXpnUl9iVGhwdk1hVW11a18taGxXeml2UjBaT093UE5yclR2SnVtTXE1VmxZZw?oc=5"
-    },
-    {
       "title": "How to Play IREN Stock as Nvidia Warns of Risks to Neocloud Partners",
       "summary": "",
       "tag": "demand",
@@ -241,14 +257,6 @@
       "source": "The National Law Review",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHdDXzJvYjNUUXVwVmZXeUNsWkc4cmN4Q3BNWkExQ3lSSjN2RXJlc09qNDZjb2tGYVdUSy01Mm9BLVQ4d1RTTDNEWGxraHpnejBCT3VUcnoyQ09PajJPWXJzV2x0VDlYcF8yWUpEb3VaOTBqTXl0cU1paXRKbWNDNHNxZVdzNExEaE84MHNlTU1abFQ2U2FJWjJIV3UwSlpOM1VvZk5yaURTbUc3aF8xaUZXeHVNT3c?oc=5"
-    },
-    {
-      "title": "Aurascape extends security policies to shadow AI and autonomous agents",
-      "summary": "",
-      "tag": "apps",
-      "source": "Help Net Security",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEhiVFQ1RWx3ejRubnJsUXdwZFZNeURySUUzbGo2dmlwVmllQWpPVGlvQTI5QmtfSGdPS1Y5MW9tTS03eTNYeFUySGtwcXdUSnpvdEF2enNYOUVJVEFNOWF5RVRadkd5NFRvRDJZZllud3pQRnloLWVtMkNlUm52WUNjQS1BUEE2bDM4TGV5Yw?oc=5"
     },
     {
       "title": "Oracle Says Abilene Data Center Done: Server Load Is 832 MW, Under One Gigawatt",
@@ -299,28 +307,20 @@
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTEJWZUdyWDRGZnIyNWdDVTZUVTZSWE1QN0NyempFU1Jpd1k0MkpSRVJnU1BzSHhaTWM4emlCTU5oX3Z3S21LRzFPc2lQR1Y1OEs4SGRodVVtd3VVRC1YNjRoYlBlOUlPTW96UlhfWkQydi01cWRHdDR5dEgzQk05YS1FVmVFRVhkN0lkZHd5a3FzNnk5R0lCYzRCUzFzNzJVbDlwU2U2UW80UlFhREVXRVNFSzBpME1BX05ieTgxTlJLWWI2U2ZTbm4xX3h0UGp1WEV5LVItSFlseDgyclFLNFVRMEk0OE1USnhpbkNCUnE?oc=5"
     },
     {
-      "title": "AI use is accelerating. So is the gap between companies.",
+      "title": "The Next Humanoid Robot Winners May Not Build Robots at All",
+      "summary": "",
+      "tag": "apps",
+      "source": "InvestorPlace",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzNYZHVFckhMNjlNUnBMUG44QlRZRHZ5T2ZHdFo3eHlWU19JZDJfM0FqQnNhNXZiXzBuamZaTEdlT05zaGdMT3VRUlB5WVNMRlFWWDlySnRSQXhiWjh3Z2NwSDJkd21PTVBLbkpQVjFDRUZCRXRja1pmREVSWHM4WThGcUx5aDdERE1qNE9WUDVhSlpzYzBXUFZCLWZjZF9UQ2thOFhB?oc=5"
+    },
+    {
+      "title": "Enterprise Signals",
       "summary": "",
       "tag": "apps",
       "source": "OpenAI",
       "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5"
-    },
-    {
-      "title": "Huawei Cloud takes AgentArts beyond China to ease enterprise AI adoption",
-      "summary": "",
-      "tag": "apps",
-      "source": "KrASIA",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTEIwNXdnTFc5UzhzSDFCM21KYXZKUzZlcXZaT1pWdkxkemtMOVRhcEY3NEpRai1RRDRMd1lCaGpNV19UMWxlMWhGWlg0d0hUaGV1XzJkWTVzRWZ0aWdWang4VHBsWDBoTWpjRDc5MXRSS0ZyX1c5eTNwVnVDeXVpRjgyQ3Z1TW1PTkc3SjVCVkt2eHpaLTkw?oc=5"
-    },
-    {
-      "title": "World's Largest AI Data Center Is Spewing Pollution That Can Be Detected From Space",
-      "summary": "",
-      "tag": "aidc",
-      "source": "ScienceAlert",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2EwbVp2d21wY2NIc1l6RlBtSV9kRV9NYUtsM3FHNnZ0MTZjQ1FEbjRBNkk4MGJiVjJoUjl4VlZBeFJ4dzVNT1JBQ3lfNUlCTzgtN3lWanJaTmE3MjFzcUtrd0tneVhZOUh1aFF6MlVZajUwNTFnZng5bVRFY0dxendmRk1hSmZXRThCR3d2ZkNKTENLRDU5MjUxT1pmZ1RwcEs2NkVZNTdaTmFrQVZDZg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb0pYT2E5MEduS2ViUE5jRXZMSUJ6akdkMnVCOVpTQUtKbXJUbzJvcjBkZzhabHhqSTJ4YlpEdlh3MjM2OHBpcG03bk80UHRYa2dBVlRR?oc=5"
     }
   ]
 }
