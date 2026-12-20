@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 13:20",
+  "updated": "2026-12-20 20:39",
   "source_note": "Google News RSS",
   "items": [
     {
@@ -8,7 +8,7 @@
       "tag": "aidc",
       "source": "T. Rowe Price",
       "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmI1Z3FrN0t6VVViZUV2THpUU2dDcG5CUUwxeGpNaVJPYTZvNHlZNnpucDFLdml1bDBjSURqUkxEbk9sZnFlb2ZpUHgzRzhxYWdHcUdDaWZGMHY5M0tIbW5EQjJjZGMyRllLSEtKU1VjSEtyRjRKRjhGYkpVV0RheE84ZU9yaUZUa3M4RWowcXJBbnp3bmE3dGpSWFI3SW1uRjdtMw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNE9zRGxJWkZReGNjQUNXaGpKLUdSZXlBdnJ3Z21WNWxwN3hhVktkVzA0M2M3RC1paFpuRWlyTFd4OHMwVUNjbWxBb2VnS3lTU29vd3p6N3VTY09MSDQ0U0NWb1VFTmdwbTJFUWdJYXFTNGlqdmc1U3pYampJakkzVFZ2ekdCRnk5?oc=5"
     },
     {
       "title": "AI spending hyperscaler capex 2026",
@@ -25,6 +25,14 @@
       "source": "South China Morning Post",
       "date": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUQzRENvcHFaZDhGRmZXRWdkTHFndnh0N0xvZV9GSmxPYzM3RnkzTDJjaTVXa3VBTmRvOWxwbmxmVmdQeWFnWkV2ZGJtQU9sQUg4RjlMSW15UDMybjJ0UGRCdUllQXZ1M2pTdWpMeTF1QVJINkhXTC01Q2JuZk9LcE1pZW10VXRtb3dFdW0wTHdWVTd3RnB3c1l6QXdaQmU1THA1Yk9OcW9aZ1NRN25VMWdhVG5DcW1mN2hIRWNJVlRwMy1nenF0bGhR0gHKAUFVX3lxTE9UQUY5VTU4UEdXaldoZ3BSS0U4SmZGVUV1NFgzZ3I0SzFKRlpnX09aVENteDVLb1NoaG1paUE3WGt0bjE0bk1OeWVrcnBTaXdlT1ZlUXBtLXFJWXV5LXVpOE0zb3FvaVZOQjZ5aklUM1o2LXJGZG1FXzlYVWE5UUQzQW5kd0RrVTBDcFdiOW1NVG5fZXJTeEFuVlo4eVktZXR0ZFZqR1k2M096dTAwby1pbGx1VzJ0ei1mNk5ONTZqTnQwc0hSSnV6SEE?oc=5"
+    },
+    {
+      "title": "Mercor's APEX-Agents Pro Exposes a Critical Gap in Enterprise AI Agents",
+      "summary": "",
+      "tag": "apps",
+      "source": "futurumgroup.com",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVZONFQ4M2pCb3FpSkpUdzNqekt4VjJVTTZlc1RZOGRkX29ZcWJmM2VpUkx1TUp3cXFVTjZuX2ExeXRqSk93SU4tV3V4UlBDTE5fMjlKY2lfeFRFRGdMcmxUazVBcTV3dGw3MnQ4V2VkR1pjdU1EeGkwVWNVa2NWMkhCcDB0WmJBZjJxbFBfWlNYSzUzNmZ5MVk1VFhUNG5NRGZNXzJ3OVE?oc=5"
     },
     {
       "title": "Tronic and Hover Energy partner on self-powered West Texas AI corridor benefiting local landowners",
@@ -83,12 +91,20 @@
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY0dRRENxa0FiYkY5RG9IOF93NkxlcDFHUDFxRDdRaFBJMkNTUFR0ZTBJRlAwdFFaZDhfYl9RVkttcTF0T3B5VUtFMjZUODJhRnNxbzIydHgzZzNDNjNnVXJIaHh4NnNNcEFzUkFsNmo0MHljVFVnNTlGa1A1amh2MjF6Tmh2aUJ5SzhKODV2MXM4V3hLUi1BOWNfenJoazJzRHlHWWtWYU1lMzdfZ0hDTXFBbXFmVm9RdVpaZWZKQnRBSVVsaDZ3YWJ2c0JaNG44LW53TmhFYURiZzl3RXh3?oc=5"
     },
     {
-      "title": "Student gives 'forgotten' lab robots a second life",
+      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
       "summary": "",
       "tag": "apps",
-      "source": "ASU News",
+      "source": "IEEE Spectrum",
       "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0oyZjZNRkRkbzVTWGVleXhpQURUcXNxSUtsQk5RRHRlc1B6ek1mR1NZM3Z6QjNIMGt3QW5PSmJiY3kxck5qSmVPa3lhTUpoc0VFaGhXaGV1SFpldDljQTljcmZ6dDZiY0hjcUNNYmgyWWV4MkoyaGR0S3FyT2hsVlhfOU1saHF4blBTQUNfT0ZmbDRTZDhTMjFjUi1ERGct?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5"
+    },
+    {
+      "title": "Nine Departments Issue Guidelines for Humanoid Robot Standard System Construction",
+      "summary": "",
+      "tag": "apps",
+      "source": "Gasgoo",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd1NOVWV2YTJmRXduV3ExajVEQ1FjQmpVemFnLUVxemlLOGRwb3l1RUVaYktWb010SmltYUVvSzY2NFhKemoxcXBNTjdOMnp6R25mRWM2VzE5M1IwM3h5X3cyOV9BWTJZcHBTN0JiLXZxQnVVUzB3UDlJLW9MaWJkM0o1NlhvY2x4Nzc3ZEU4YjI1b1JkczBsaHR5V2hsUlB6TjBzSklYQnl4YXh2UUdnc3BlRUF4a3pZQTl5S0NMbmJTc2FYeElvdDAxR1ExS2pLMlh4M05jZzZMTjA?oc=5"
     },
     {
       "title": "3 forces shaping tech in 2027: Personal agents, physical AI, human involvement",
@@ -105,14 +121,6 @@
       "source": "台視全球資訊網",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNemZ0d01nN3Qzakl6Y1hmSkw5amJXQldQelNld3VMVDhlUmFtNDM0REttSjVRdEQ4ZVNhckpLV0tzUmxLbGNNQmZPSHh0VVkxeXhnNUdrU3ljS1V3OGkwbjliS0lJb1RsbzNHX3JlRHdCU2NyWUxOTWx0bUxzNHRFbDh6NndzWUUtbnBmVDk4RC1EZw?oc=5"
-    },
-    {
-      "title": "美 AI 建設瓶頸：德州資料中心接電須層層審 恐拖到2028年才獲准",
-      "summary": "",
-      "tag": "aidc",
-      "source": "經濟日報",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iX2w5U1V4akI0NHZIS2d5QWZNOFgzcVNQOUpWRkdXWFFTMEVUV3FmYlRpM21lRHRGVk5hSWlJZXA3enU5blJmQWJEU3VvQXRJdERsWVdLOHlHd9IBX0FVX3lxTFB0UXp3Z05KWTFYNGI5UmNsNUJTVlB4QWpQYk9ON0R6WDdERC1LZ3RtbjFUU3Fxb0pnWUp1MDBDYjd1VVFOV0xXRmQ2ZXQ3SDdhMy12ZzhkQXA1Q1dJZEJB?oc=5"
     },
     {
       "title": "AI資料中心需求強勁美光預估第2季營收優於市場預期| 國際",
@@ -166,7 +174,7 @@
       "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
       "summary": "",
       "tag": "products",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBuUlZBanYyazdCU0ZSbjJrUXprWFdPQnE1c3RLZTZJYVczMnpWY0l0dXpIbWFiUVcxNHFMTC1XMFJSTzRiMlBWWUxpVlFiaDNXbzVUZ01Ja09oN250VXNlbXNlbUdveHg1d1BjRTY0aTB3dDNUR21CcnkwTFpHcHYtY2Z6Ymt2ZDBDcjlJbm1CREVhNmgtUjdCQk81UldRdVhkMHh1NkdkTkJ4SDVrZQ?oc=5"
     },
@@ -177,6 +185,14 @@
       "source": "www.crn.com",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY3Qya1lEZ19oMDd3aU9BT3FHT3RSS1ZwQmtINFZKbEFxaXNya0IxNWZoZGoxeXVZM3ZQR1Q2Z3hZMW1wUTl1Q3FueE1UUDB6NElNRUNuc1NQMnpra25FZ05vSE1uNmdlTUtGbjdtQUJSd2Z1TUs4MmdQd19lelN0b0RxcnR0anJRWXZlbEZOdUtLelFSendLTk1uUmFlNVpHQVI4QlM0TzRWWDJzRjFBQURneXBKM18xX3pGWlBQQzdHUV9OVE1pSFBPem56a0Q3M00zTmllUXF5dw?oc=5"
+    },
+    {
+      "title": "Nvidia Pitches Revenue Share, Keeps First $5/Hour of GPU Rentals",
+      "summary": "",
+      "tag": "products",
+      "source": "AI Weekly",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFJNbnlsSU5ZSFRxaDlzS1liWUR3NkZ5NWVRSEVUZXhMcmdMSmJibFBaWS1MbzAyWURaUGg3YjJBbGpSbGk2dTVLVUtjSy1kM3B3WEVVLVFyUmFCM3ZrRDdUZk5HZFk3WF9oOE1SM29QNC0zTExDTW01TF9sZlRVS1JIcUhPbm0yWmt1MDlaLTBMZw?oc=5"
     },
     {
       "title": "\"This thing is not going to Mars\": Inside the turmoil at humanoid robotics startup Foundation",
@@ -225,6 +241,14 @@
       "source": "Morningstar",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkhZOURIZUNUb1I0eHF5MHM0SDdNVW1UeVhJR240bTlObzYzWHZOLU9lclJISWoySWpKNGxDYVNZeGRuOGpadWdBTktDLVFRNU5EQ3pPU0RuTEFWcExDemZreXZSeDhCNjZqVkJUOHZGc2xQVmlXdlFHa0FjbUQwR1FVTVlLbzhXQlVvVUpFQWZ4dEp0X3JUcHV2bEpsbVlURExqRGlydTdNOHdIc0s4?oc=5"
+    },
+    {
+      "title": "AI資料中心恐迎「天價稅單」！美民主黨案擬10年徵4410億美元",
+      "summary": "",
+      "tag": "aidc",
+      "source": "自由財經",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnSEwyaXp6ZFpDeHNiSTBYdEk4cVkzc0VlSnlCM2NrUlpWcFYwZlBkcEs3M1oxSFZzMHhCMGNka3QyOXlPVER5aWJ4VjVFZlFVTUtULVYxVzhXQlpUQXU00gFkQVVfeXFMTTVuY2hEa2RZSGRLLUxNYXZCdzVqQk9UQlJHNWtqREFULUs3eGExeVozaW1MTEFhdUNFOHRIcUtKZ2N5TFRTY0RYQWNieWlIU21rYmttNG5DR2QzcEQ4OUxwTkgzRw?oc=5"
     },
     {
       "title": "歐洲AI資料中心需求仍旺ABB砸2億美元擴產- 新聞",
@@ -283,14 +307,6 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ESW0xd3pjQ3h4NDRDdjAyS01kbHBZNXI3dEYzWUhsZElVM3RWTzN3dmpaTXVFelFUM2c0RWtOLV9nby1zYWthcE53SWpnbVBvdjA0LUNFRQ?oc=5"
     },
     {
-      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
-      "summary": "",
-      "tag": "apps",
-      "source": "IEEE Spectrum",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5"
-    },
-    {
       "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
       "summary": "",
       "tag": "apps",
@@ -305,22 +321,6 @@
       "source": "Summit Partners",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnFxTXpCOFA4RkNBRDZoVkVUWnNMaVhCdGdUSGNMSm5pS01HaENkRFJHMkRod0kwanVzU0VXejZUTnhvU0ZBU3BMdmRiYkFodU9TRmZWY1h5anlPSkxzdTY1bWN4MTM0dGlZcW15UVFQb3ZTdzRFQ0FneUhzODBVRmJ3?oc=5"
-    },
-    {
-      "title": "Enterprises are rolling out agents quicker than they can handle",
-      "summary": "",
-      "tag": "apps",
-      "source": "IT Pro",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQckE1bkJjeFA3emRybXgyMmNoQWZ1Y2J1Sk04WTlOVTJRbVA5X0M3YTdlUGg4VlFnTXZLVy11ekhxXzRMUVhfSzN6OEFBS3pkX2dFcTJFV3NCLTlYN0tUSGNXcFEySTBuQndUaTFFUXRZWFhZbWw1T3MxVEEwa2JkZWdVTEZPWWVib25HN2NTUFpXZ1BYc3dCaXgwV2k3amxIZ3VZNkRIdTZXdUE1Y21aQjhRLXdhQUZYZFgwZQ?oc=5"
-    },
-    {
-      "title": "Aurascape extends security policies to shadow AI and autonomous agents",
-      "summary": "",
-      "tag": "apps",
-      "source": "Help Net Security",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEhiVFQ1RWx3ejRubnJsUXdwZFZNeURySUUzbGo2dmlwVmllQWpPVGlvQTI5QmtfSGdPS1Y5MW9tTS03eTNYeFUySGtwcXdUSnpvdEF2enNYOUVJVEFNOWF5RVRadkd5NFRvRDJZZllud3pQRnloLWVtMkNlUm52WUNjQS1BUEE2bDM4TGV5Yw?oc=5"
     }
   ]
 }
