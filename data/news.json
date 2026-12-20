@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-20 05:30",
+  "updated": "2026-12-20 13:20",
   "source_note": "Google News RSS",
   "items": [
+    {
+      "title": "This time it’s different, just like the last time: What history tells us about the AI boom",
+      "summary": "",
+      "tag": "aidc",
+      "source": "T. Rowe Price",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmI1Z3FrN0t6VVViZUV2THpUU2dDcG5CUUwxeGpNaVJPYTZvNHlZNnpucDFLdml1bDBjSURqUkxEbk9sZnFlb2ZpUHgzRzhxYWdHcUdDaWZGMHY5M0tIbW5EQjJjZGMyRllLSEtKU1VjSEtyRjRKRjhGYkpVV0RheE84ZU9yaUZUa3M4RWowcXJBbnp3bmE3dGpSWFI3SW1uRjdtMw?oc=5"
+    },
+    {
+      "title": "AI spending hyperscaler capex 2026",
+      "summary": "",
+      "tag": "aidc",
+      "source": "Startup Fortune",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lUnNuQ0kyenIxX1dHYXdYaVJjM19hdUEza0JBemxNanpNSVVUTXJiOTBMT3ROWjlpblpxaEhSV1FzaWlPdXVVR1JTM1RGbVZnUU1ibF9QSVFkUW1RVUZZN2RXX0RyQ1gxMVYtZ3ctb21QUEE1?oc=5"
+    },
     {
       "title": "China may lose the lead in humanoid robot race against US, industry experts warn",
       "summary": "",
@@ -67,6 +83,22 @@
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY0dRRENxa0FiYkY5RG9IOF93NkxlcDFHUDFxRDdRaFBJMkNTUFR0ZTBJRlAwdFFaZDhfYl9RVkttcTF0T3B5VUtFMjZUODJhRnNxbzIydHgzZzNDNjNnVXJIaHh4NnNNcEFzUkFsNmo0MHljVFVnNTlGa1A1amh2MjF6Tmh2aUJ5SzhKODV2MXM4V3hLUi1BOWNfenJoazJzRHlHWWtWYU1lMzdfZ0hDTXFBbXFmVm9RdVpaZWZKQnRBSVVsaDZ3YWJ2c0JaNG44LW53TmhFYURiZzl3RXh3?oc=5"
     },
     {
+      "title": "Student gives 'forgotten' lab robots a second life",
+      "summary": "",
+      "tag": "apps",
+      "source": "ASU News",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0oyZjZNRkRkbzVTWGVleXhpQURUcXNxSUtsQk5RRHRlc1B6ek1mR1NZM3Z6QjNIMGt3QW5PSmJiY3kxck5qSmVPa3lhTUpoc0VFaGhXaGV1SFpldDljQTljcmZ6dDZiY0hjcUNNYmgyWWV4MkoyaGR0S3FyT2hsVlhfOU1saHF4blBTQUNfT0ZmbDRTZDhTMjFjUi1ERGct?oc=5"
+    },
+    {
+      "title": "3 forces shaping tech in 2027: Personal agents, physical AI, human involvement",
+      "summary": "",
+      "tag": "apps",
+      "source": "TechTarget",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFF6UUJtU0dBaG4zN3VzTmIzdjFrd0o2Z3RJRXlhNzhMaFh4U0lSM3hjWWxmdENtQ3l4UWRxZmJOOEFuY285Rkh1Vm1vMUphV1prR3RhR2hPcDR4NUhfZW0wT3ZFbXVfeGozZ05kSWhQTW5tUzhFb2tBeDN1ZXo3LUFhUjFNel9kWTloMHMxbWdla1JLcDNYVzM0eEs1WFBEclRtcVVwZnY0T3AxTVByVC1B?oc=5"
+    },
+    {
       "title": "英國資料中心建設不足，恐危及國家安全",
       "summary": "",
       "tag": "aidc",
@@ -115,20 +147,20 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHZPMXlYSC1VeFRhdmFudFdPYWkzS3FPYlMzOWxTZTBYcVV2MUs5WDNCLTlScjdpUTNzcHVqM3d4UGdpVEhzRWJDZjIxVTRNQzRPdnJqOFMtQXNRVVd5SHJZRlZBTmU5THVZRVVGQ0dlWDR4LVFvVVhiLWt1bVNnUGxhUFIyeTVtRnY1QVVoOVliaDFvY3lmMTk2M3VFTmtodjU5UkhB?oc=5"
     },
     {
-      "title": "Can Nvidia remain the central bank of AI?",
-      "summary": "",
-      "tag": "demand",
-      "source": "Financial Times",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yWDg5Y2pCYTZ1TS1MbzgxLTV3Qm9oREd3UUJoendNV1lPeGowVFo2dUhBWGdmd1JVUE9qR0hxSEN4QjJ3cDBudVpickhINmVSWXFEdVdoTVAxNnpsQ09oSUpDMHBGSm9Ua18xWnN1ZC0?oc=5"
-    },
-    {
       "title": "IREN Surges 11% as Its First NVIDIA B300-Powered AI Cloud Goes Live for a Customer. The Stock Is Still Down 64% This Year",
       "summary": "",
       "tag": "demand",
       "source": "24/7 Wall St.",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbzZfT0o5b3ZUUXQ5SEFhc1VVdlVmcDNGb3lyWGlPUjEyM2pLUUtheWhlaDU4MkdaSHY4TndBaHNReHhHUEpPVDRVSHh5ekZkNjRfRExKbVhIejh5dDgzRFVsU0lsS19hNVU1RFR1TnVJekZ0aldFcThqR25NNVVQZnJkVVpKX3VQeXBRQlNiTEV6S2UyMy1BY1BEUS1hcmplemdrdG5GZWxMLVFXLURFekdBdWc5RlB1YlNLM3p4VGd1cWQ2U0xPOFp1V2lkSFpyOGVXRmhYdnRxSlhSMUNkOFJyclZJYjhMci13MkVUNDdsYmJK?oc=5"
+    },
+    {
+      "title": "Can Nvidia remain the central bank of AI?",
+      "summary": "",
+      "tag": "demand",
+      "source": "Financial Times",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yWDg5Y2pCYTZ1TS1MbzgxLTV3Qm9oREd3UUJoendNV1lPeGowVFo2dUhBWGdmd1JVUE9qR0hxSEN4QjJ3cDBudVpickhINmVSWXFEdVdoTVAxNnpsQ09oSUpDMHBGSm9Ua18xWnN1ZC0?oc=5"
     },
     {
       "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
@@ -193,14 +225,6 @@
       "source": "Morningstar",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkhZOURIZUNUb1I0eHF5MHM0SDdNVW1UeVhJR240bTlObzYzWHZOLU9lclJISWoySWpKNGxDYVNZeGRuOGpadWdBTktDLVFRNU5EQ3pPU0RuTEFWcExDemZreXZSeDhCNjZqVkJUOHZGc2xQVmlXdlFHa0FjbUQwR1FVTVlLbzhXQlVvVUpFQWZ4dEp0X3JUcHV2bEpsbVlURExqRGlydTdNOHdIc0s4?oc=5"
-    },
-    {
-      "title": "56% of Fund Managers Now Expect Big Tech to Cut AI Spending",
-      "summary": "",
-      "tag": "aidc",
-      "source": "24/7 Wall St.",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnVwUnVkcldpaTBnQ1BuZ2kwSXc4d21zeTU0ZVFKQjFsY3RyNVZFb2h6aE9CcHJTeUxuSUNpbDhKREdvMGxoWkpJX2o3WExHb3JENkZST3h3NF93MjJLZjh0a0FKZjJjZDVpQVo3WEhCazZvZlVEYzZsQzE0UFFsSU9lUV9adDJkYUEzWW5yLWhGSnVtQ0xzMkdueER5cFhTa0c4SA?oc=5"
     },
     {
       "title": "歐洲AI資料中心需求仍旺ABB砸2億美元擴產- 新聞",
@@ -283,14 +307,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnFxTXpCOFA4RkNBRDZoVkVUWnNMaVhCdGdUSGNMSm5pS01HaENkRFJHMkRod0kwanVzU0VXejZUTnhvU0ZBU3BMdmRiYkFodU9TRmZWY1h5anlPSkxzdTY1bWN4MTM0dGlZcW15UVFQb3ZTdzRFQ0FneUhzODBVRmJ3?oc=5"
     },
     {
-      "title": "Aurascape extends security policies to shadow AI and autonomous agents",
-      "summary": "",
-      "tag": "apps",
-      "source": "Help Net Security",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEhiVFQ1RWx3ejRubnJsUXdwZFZNeURySUUzbGo2dmlwVmllQWpPVGlvQTI5QmtfSGdPS1Y5MW9tTS03eTNYeFUySGtwcXdUSnpvdEF2enNYOUVJVEFNOWF5RVRadkd5NFRvRDJZZllud3pQRnloLWVtMkNlUm52WUNjQS1BUEE2bDM4TGV5Yw?oc=5"
-    },
-    {
       "title": "Enterprises are rolling out agents quicker than they can handle",
       "summary": "",
       "tag": "apps",
@@ -299,28 +315,12 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQckE1bkJjeFA3emRybXgyMmNoQWZ1Y2J1Sk04WTlOVTJRbVA5X0M3YTdlUGg4VlFnTXZLVy11ekhxXzRMUVhfSzN6OEFBS3pkX2dFcTJFV3NCLTlYN0tUSGNXcFEySTBuQndUaTFFUXRZWFhZbWw1T3MxVEEwa2JkZWdVTEZPWWVib25HN2NTUFpXZ1BYc3dCaXgwV2k3amxIZ3VZNkRIdTZXdUE1Y21aQjhRLXdhQUZYZFgwZQ?oc=5"
     },
     {
-      "title": "A real megawatt beats a hypothetical gigawatt: QumulusAI’s case for ‘pockets of power’",
+      "title": "Aurascape extends security policies to shadow AI and autonomous agents",
       "summary": "",
-      "tag": "aidc",
-      "source": "SiliconANGLE",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQel9FRHU0ajNmSHpNdHRSbWdQeGFOaEZEdHZkcEV5MURpSjVsNVdMV3NWUTducUVUTW4wVkNKX0JDTXo2S21QMVNGY0dodHZpZ01YMmJHcHFjNjJRRlVtLU1UQXRSdm04aGktQ1M5RkdDX3V3MjRuZUh3dW5wZlZIUmpwV256SVZ4SmprWUhLYy1mNDF3TllQTEZOcGZfcDl5cU9pMVM0QVdzd2syaFNxOGdYc2ZlRGhUaWxV?oc=5"
-    },
-    {
-      "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-      "summary": "",
-      "tag": "aidc",
-      "source": "24/7 Wall St.",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHc3MjloY0MzWWFtQWVablREWjUwcThNcWEyLVNLRW42d2pLc1FJemZmSW1aX2txc1hiekY1QmZnRGR5RmFQbXVrRWV4RGZYRUFYcjVLWWNDMHdIYzFaaFRiOWh4OFNMTGtnWWZzd0g5RzZUT1RXRE9fZU83ajFnMXE3Rl9vVm1vVlR1OVJvTXdfZ3RlMDJvOFR4VXhBS2ViVl83UkpKRzVWVUpvVmlfNWJXYi1xTXdNRlAxVQ?oc=5"
-    },
-    {
-      "title": "AI Fear Peaks as CAPEX Continues to Surge",
-      "summary": "",
-      "tag": "aidc",
-      "source": "Zacks Investment Research",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGMxdUJTRGxaZVR2NEtCY1NTcXNoazdjY0pKVGwtQ2oxZWk3blhBbUwxS19QalU0N1FTX1RUOF9DN3pwUE9UbWo4YjNwbjF1MGxudGRCaEdQdlNjYk9VTmN1bFJvdnlwYTJPbWw4Nm1QNEtKdXFoSGNnTExtOG52bzJfNWZ5c2xOdFE?oc=5"
+      "tag": "apps",
+      "source": "Help Net Security",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEhiVFQ1RWx3ejRubnJsUXdwZFZNeURySUUzbGo2dmlwVmllQWpPVGlvQTI5QmtfSGdPS1Y5MW9tTS03eTNYeFUySGtwcXdUSnpvdEF2enNYOUVJVEFNOWF5RVRadkd5NFRvRDJZZllud3pQRnloLWVtMkNlUm52WUNjQS1BUEE2bDM4TGV5Yw?oc=5"
     }
   ]
 }
