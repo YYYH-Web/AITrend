@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 20:39",
+  "updated": "2026-12-21 05:47",
   "source_note": "Google News RSS",
   "items": [
     {
@@ -51,14 +51,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03RlVVaURLaThOdUgzSlZ4UnRYUlM0bERzMTZ0YjVGbFExOXcwaUp2cV9xbWZZWTk1T0lFTV9jbXFwem1hSW5PMVo2a254dw?oc=5"
     },
     {
-      "title": "AI資料中心需求爆發 光學製造廠Fabrinet首季營收大增78%",
-      "summary": "",
-      "tag": "aidc",
-      "source": "商傳媒",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQSHFoMktPaTUta0oxck9uVTg3VDkzT0Q1VzJyUi11ZjN1Yl82YTRISE5vbkUtbFM2cmVQS0NrRzZLclIxYUEyTE55YzZlWXpzMVNDb1pXWjBEczBuUlp2R3dtalNYSGUxWGF3RUFFcVJLLXN1LUpDaVZBTndjUUJ6cFp5V3VUblVMenl6cXhzYU00N1pxekFKX1JtQ3h0S0xkZGtfU0c2SmJtNFM4QjhueHE0eDJtcnp4b08yWFQxa0NyMDVpQjFqUGNVRUE4a0I4WnZjckxsdzVOTmU2aWloWmVZaHZGNG0xZHktbjF6VS1YRGpSbkh6WGhLaW9JSUVyZmtITEs2NW1WUzd5Zzd2ZV9fQUhJUXlsZkZVMFVLNV9kdjgwamtIWnRCQTNIMm5uWHdtdVdUaWVkZEpkMnhjM1M2TzJwQmk2WnJ1eG9VamdkMXpoUDVjQ2RoSQ?oc=5"
-    },
-    {
       "title": "Own Amazon? Its Anthropic Profit Isn’t Cash",
       "summary": "",
       "tag": "demand",
@@ -88,15 +80,23 @@
       "tag": "products",
       "source": "The Globe and Mail",
       "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY0dRRENxa0FiYkY5RG9IOF93NkxlcDFHUDFxRDdRaFBJMkNTUFR0ZTBJRlAwdFFaZDhfYl9RVkttcTF0T3B5VUtFMjZUODJhRnNxbzIydHgzZzNDNjNnVXJIaHh4NnNNcEFzUkFsNmo0MHljVFVnNTlGa1A1amh2MjF6Tmh2aUJ5SzhKODV2MXM4V3hLUi1BOWNfenJoazJzRHlHWWtWYU1lMzdfZ0hDTXFBbXFmVm9RdVpaZWZKQnRBSVVsaDZ3YWJ2c0JaNG44LW53TmhFYURiZzl3RXh3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUEhUaHVWN280MUloRVNCWU9YVFNjZFNheUVhZklTaHh5amdmU1FjX3NoX09pcWdJMkhJZ0owd1RNMWFGc2ZNZVN1aHFDWDQ2NzJjOXozNU9kMmNoMGw2Wkx3RjlLelRHZm1FSWFVOThrbEpfb2NRRmY3TDlGWi1ZVVhTSUMtRWNiM3FYZXJ4aXIxNUs5c2VJdzdRaWlaOHloMW1TZUpYZGIydjJ2d2lNX2lhNERuY2hZOFlqZDJmV1pGSk1SYTNwdF9WX05JX2JaVUhmYnFwLWFrcHUw?oc=5"
     },
     {
-      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "title": "Coherent (NYSE:COHR) - Stock Analysis",
+      "summary": "",
+      "tag": "products",
+      "source": "Simply Wall St",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1aTZsV0pzeE1HYzRzWG5jUjBfS1dPU051UURmZjkwU05ia1VUdVVnRVBrOXBnMEI4MGNpOHJ6RHlxc3lXU1hNV184RWtOYWc4UjByZHo0SXhnUHhjYTVlYnJXZGMxdw?oc=5"
+    },
+    {
+      "title": "Improved standards eyed for humanoid robots",
       "summary": "",
       "tag": "apps",
-      "source": "IEEE Spectrum",
+      "source": "China Daily",
       "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jOGM3TEZvSWY2VG55X2phc05kSXJKZVU0aGxvdXpQWGZGSGdvelNjYkZYb0dIUktpMkhTU2ZUNmgzaThDcG5JdWZMRHptZDRIM012TUtRVE1pSzFWNThlWkdzbFlSaFRWWE94QVpYN3FRVWJCcXhhQkU2MHdOQQ?oc=5"
     },
     {
       "title": "Nine Departments Issue Guidelines for Humanoid Robot Standard System Construction",
@@ -113,6 +113,14 @@
       "source": "TechTarget",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFF6UUJtU0dBaG4zN3VzTmIzdjFrd0o2Z3RJRXlhNzhMaFh4U0lSM3hjWWxmdENtQ3l4UWRxZmJOOEFuY285Rkh1Vm1vMUphV1prR3RhR2hPcDR4NUhfZW0wT3ZFbXVfeGozZ05kSWhQTW5tUzhFb2tBeDN1ZXo3LUFhUjFNel9kWTloMHMxbWdla1JLcDNYVzM0eEs1WFBEclRtcVVwZnY0T3AxTVByVC1B?oc=5"
+    },
+    {
+      "title": "Rising Concerns About Environmental Damage from Massive WV Data Center",
+      "summary": "",
+      "tag": "aidc",
+      "source": "Appalachian Voices",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZOWxiN0NWVW5MTTZ0b3VMZTY0eGl6dnk1ZkJXQ0t2NTRPZ0RmcmZCSG9LT0d5NVp5dFN1Sy1ZUEJCNTZRRlVzSzkzd0dHT2htSjRsQjBMbVo1NlIyeUo4SkVXQ0drLVBQa0RaWFBQWQ?oc=5"
     },
     {
       "title": "英國資料中心建設不足，恐危及國家安全",
@@ -155,12 +163,12 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHZPMXlYSC1VeFRhdmFudFdPYWkzS3FPYlMzOWxTZTBYcVV2MUs5WDNCLTlScjdpUTNzcHVqM3d4UGdpVEhzRWJDZjIxVTRNQzRPdnJqOFMtQXNRVVd5SHJZRlZBTmU5THVZRVVGQ0dlWDR4LVFvVVhiLWt1bVNnUGxhUFIyeTVtRnY1QVVoOVliaDFvY3lmMTk2M3VFTmtodjU5UkhB?oc=5"
     },
     {
-      "title": "IREN Surges 11% as Its First NVIDIA B300-Powered AI Cloud Goes Live for a Customer. The Stock Is Still Down 64% This Year",
+      "title": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
       "summary": "",
       "tag": "demand",
-      "source": "24/7 Wall St.",
+      "source": "Yahoo Finance",
       "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbzZfT0o5b3ZUUXQ5SEFhc1VVdlVmcDNGb3lyWGlPUjEyM2pLUUtheWhlaDU4MkdaSHY4TndBaHNReHhHUEpPVDRVSHh5ekZkNjRfRExKbVhIejh5dDgzRFVsU0lsS19hNVU1RFR1TnVJekZ0aldFcThqR25NNVVQZnJkVVpKX3VQeXBRQlNiTEV6S2UyMy1BY1BEUS1hcmplemdrdG5GZWxMLVFXLURFekdBdWc5RlB1YlNLM3p4VGd1cWQ2U0xPOFp1V2lkSFpyOGVXRmhYdnRxSlhSMUNkOFJyclZJYjhMci13MkVUNDdsYmJK?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWs3YmUtSEhCYTN3dFFWQ1hpNHEyWm51cHk3NVF0QlB1akFwNXMyWGpJVG1McUg3V1RaRWpmaTE3cWJyV3RkVU0zT1ZpczJIb0dfbW11U1VhTXdFX3o0Nk9LeDUtYnJpekVvMkNUUjgyelZ6UENQRkZMMmNmUnY2WlJadTZtRnJfQ3lHdnhUdXdtMndHUEhmeU1RX3JVcGU0OGc?oc=5"
     },
     {
       "title": "Can Nvidia remain the central bank of AI?",
@@ -169,6 +177,14 @@
       "source": "Financial Times",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yWDg5Y2pCYTZ1TS1MbzgxLTV3Qm9oREd3UUJoendNV1lPeGowVFo2dUhBWGdmd1JVUE9qR0hxSEN4QjJ3cDBudVpickhINmVSWXFEdVdoTVAxNnpsQ09oSUpDMHBGSm9Ua18xWnN1ZC0?oc=5"
+    },
+    {
+      "title": "IREN Surges 11% as Its First NVIDIA B300-Powered AI Cloud Goes Live for a Customer. The Stock Is Still Down 64% This Year",
+      "summary": "",
+      "tag": "demand",
+      "source": "24/7 Wall St.",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbzZfT0o5b3ZUUXQ5SEFhc1VVdlVmcDNGb3lyWGlPUjEyM2pLUUtheWhlaDU4MkdaSHY4TndBaHNReHhHUEpPVDRVSHh5ekZkNjRfRExKbVhIejh5dDgzRFVsU0lsS19hNVU1RFR1TnVJekZ0aldFcThqR25NNVVQZnJkVVpKX3VQeXBRQlNiTEV6S2UyMy1BY1BEUS1hcmplemdrdG5GZWxMLVFXLURFekdBdWc5RlB1YlNLM3p4VGd1cWQ2U0xPOFp1V2lkSFpyOGVXRmhYdnRxSlhSMUNkOFJyclZJYjhMci13MkVUNDdsYmJK?oc=5"
     },
     {
       "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
@@ -243,6 +259,14 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkhZOURIZUNUb1I0eHF5MHM0SDdNVW1UeVhJR240bTlObzYzWHZOLU9lclJISWoySWpKNGxDYVNZeGRuOGpadWdBTktDLVFRNU5EQ3pPU0RuTEFWcExDemZreXZSeDhCNjZqVkJUOHZGc2xQVmlXdlFHa0FjbUQwR1FVTVlLbzhXQlVvVUpFQWZ4dEp0X3JUcHV2bEpsbVlURExqRGlydTdNOHdIc0s4?oc=5"
     },
     {
+      "title": "56% of Fund Managers Now Expect Big Tech to Cut AI Spending",
+      "summary": "",
+      "tag": "aidc",
+      "source": "24/7 Wall St.",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnVwUnVkcldpaTBnQ1BuZ2kwSXc4d21zeTU0ZVFKQjFsY3RyNVZFb2h6aE9CcHJTeUxuSUNpbDhKREdvMGxoWkpJX2o3WExHb3JENkZST3h3NF93MjJLZjh0a0FKZjJjZDVpQVo3WEhCazZvZlVEYzZsQzE0UFFsSU9lUV9adDJkYUEzWW5yLWhGSnVtQ0xzMkdueER5cFhTa0c4SA?oc=5"
+    },
+    {
       "title": "AI資料中心恐迎「天價稅單」！美民主黨案擬10年徵4410億美元",
       "summary": "",
       "tag": "aidc",
@@ -297,30 +321,6 @@
       "source": "Barchart.com",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNazh2cTM1bWo1S3pFRmlSREJ6TkhZWTd2WENxdVFrRS1sRzFDUjk2MjRyZ0w3WmJySUh3YjlXeG5rT2h5RHA1S3FDcVFzU29mSTRnemg5QUlObDdNVUc2anY2dFRXakh0UHAyQ2JETkpIeUc4SlV3ZE9NZFdCTXRYWXMzUVRUOV9Xc19kdWRmV2s3R2ZWWmwtUlhWb3BkNEM1dEpjbEV3TnhxVDJWOVV4SFl3?oc=5"
-    },
-    {
-      "title": "“U.S. Regulatory Pressure Closes Nvidia’s Wallet”: AI Infrastructure Funding Crunch Deepens as Expansion Gives Way to a Fight for Survival",
-      "summary": "",
-      "tag": "demand",
-      "source": "Economy.ac",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ESW0xd3pjQ3h4NDRDdjAyS01kbHBZNXI3dEYzWUhsZElVM3RWTzN3dmpaTXVFelFUM2c0RWtOLV9nby1zYWthcE53SWpnbVBvdjA0LUNFRQ?oc=5"
-    },
-    {
-      "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
-      "summary": "",
-      "tag": "apps",
-      "source": "The Robot Report",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0dwRE9FUWp2cnNRQkliRnJ1WUdJMm9XQXZ6d2pDTE1mUm91bjFxU19YQTBjeWhZTnFGUl9XcHEyUFN5Ukh2UmhTVVIyYmpmOTgtZUxHMlJkclZONEdadmZUbTFYUmc3aU8tQkFfOS1OVUk5elhpcEZUOWhPdjlKYmpaYkVEQ1hTajAzeHpoVW1XdnlaRmFhWmZfbHV4RjQ?oc=5"
-    },
-    {
-      "title": "The Context Layer for Enterprise AI: Our Investment in Databricks",
-      "summary": "",
-      "tag": "apps",
-      "source": "Summit Partners",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnFxTXpCOFA4RkNBRDZoVkVUWnNMaVhCdGdUSGNMSm5pS01HaENkRFJHMkRod0kwanVzU0VXejZUTnhvU0ZBU3BMdmRiYkFodU9TRmZWY1h5anlPSkxzdTY1bWN4MTM0dGlZcW15UVFQb3ZTdzRFQ0FneUhzODBVRmJ3?oc=5"
     }
   ]
 }
