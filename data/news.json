@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-26 14:17",
+  "updated": "2026-12-26 21:29",
   "source_note": "Google News RSS",
   "items": [
+    {
+      "title": "伊朗揚言摧毀美國AI資料中心！航母、能源設施全列目標油價再拉警報- 國際",
+      "summary": "",
+      "tag": "aidc",
+      "source": "工商時報",
+      "date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45YTRnVjIxdVdMaVJTcGtjS3RFdExNeFZKNDhTdU43NHJZTm8xdmpiamwwNzl1d2VmcXhRbTdRTnJOVzNmTHk0ZnFrTW5ocGNjczY3cm9faEJnTTd1YURR?oc=5"
+    },
     {
       "title": "Meta to Build C$13 Billion Alberta Data Center, its First in Canada",
       "summary": "",
@@ -99,6 +107,14 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUnhKVGlLVlIwbk1VcHNlX0lZeWRoNXVVUzZWTmV3NnJxdlg1MWFVckNOWVAxZ0k1TllZWHNmbkRXVVFlQV95MjgwazJPYldOMkNyNTF0N1gwWmdrdmYwcWxjM1FhOUptbnJnVG1vWUZvZWJFVlB3blh6Q0dXbVN0R1JtRlgwLU9RcTF4dFlXOGp0TmRIb0lGQUQxWThPamhzeE1ONnFEUldVOVhWR3c?oc=5"
     },
     {
+      "title": "Nvidia's Jensen Huang Eyes AI Infrastructure Expansion Into Space",
+      "summary": "",
+      "tag": "products",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kOVdFVnRQV2N6elJrejZYWUs4NHd4d1lPel9yM1hDVWtmdlpqQU0yaldoS2VkZFU4dFBjdkt6V0xDUnN0ZzYzY2x1UGNhM2txU2s4OXZjak1nR1EwdjRXTHNkeW1Ea3M?oc=5"
+    },
+    {
       "title": "STMicroelectronics Unveils AI Data Center Optical Engine Platform",
       "summary": "",
       "tag": "products",
@@ -161,14 +177,6 @@
       "source": "Yahoo Finance",
       "date": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaGlCeGI0ZG90T2dQRnJBLTljZWIxaGh6NVNuYllVcjB1X3FBZFl5R3V1Z1BXYm5BWENpVEZDM1ZsV09zY2ZsMzhNUHdUMVRSOXN1NkVYU29YX09wX0o4ckJsRDF3cVpoWWlMZlpfbDZoU1NfZ2haQ1MxR0Q2U1FKUkkxckNZZ3R5ZnluNDU1QnlZMXp1Zkdpblk0TnVldE0?oc=5"
-    },
-    {
-      "title": "Enterprise AI Agents Need Better Context, Not Smarter Models",
-      "summary": "",
-      "tag": "apps",
-      "source": "ET CIO",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY2RMR1RFenRXdHotNGRBakdFVnd6WjJyLUFDdUtROVF0b0tRX3R6TEZSQlZqOGU1U3Y1US04Z1g2QnoxdGJnQVp2d2puY3VReVNEbi1leDRHb2gwdDRLUmRKbUZvMy1RZ1ZJVkJ2d2psajZfbVRqX3RIRmVRdXFtcWxfVDRtUzloM0RsNzlsdmZlTHdVWmhuc183SmwtNUszN01wSFdZVm43VHVLcHUyVHFjQjBNTlRoM1EyVzNwaHhfZmlQYmt3VWpR0gHPAUFVX3lxTE5LU2F4bjBjSE96Q0JKZlQ5ME5XS25xNVBOaUFSSUMzeE11NmthRHVsMW4wYXJjTTg4VFdNZjF3Vi1LNVBTYU9LdWRfLVZvN2MxTFU1VkpNOEs0ZlpLc21ZcmdSZXJraC1GSE8tVGZpN0czU040UWJhTjhOck1RZDQtc2d1S1loUmpyUlJRNDV3S1NhNTVLUUhTc0J4NEd4aDZWU0EwVlZqTzc2TkZYcjhPSzNxbHg1bFlsR0VXNXVaa0xXQnBTODkxZ3JqcHhfdw?oc=5"
     },
     {
       "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity",
@@ -243,12 +251,12 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOV82a0toaG13TVRBLU5MOVZXejA5QWRBMjVuR0UzMERyeDRfbWNMcHJmeXdNUUR3bDVxLVBPMXAzTmpNcjMwQjRkMXp0b1dFOTdieTlGZDc3dzRFcFFfdlhzZm9na3VHYms5Q09HZ0c0aUZ6LWUzR05ZVWF2OXNHTzRSZzBuY1V2X1RWaHJCMW00bHZSOU4yT1NtR2EyUFEwZzdzRQ?oc=5"
     },
     {
-      "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario",
+      "title": "\"AI Central Bank\" Nvidia Plows $70 Billion Into Investments This Year; S&P Downgrade May Prompt Tighter Spending in 2027",
       "summary": "",
       "tag": "demand",
-      "source": "The Motley Fool",
+      "source": "BigGo Finance",
       "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVRvWXpnWGd4cURvSzZfYW5YT09ibkMyVG9rakpSM0psRFJoZlBRaGUxRFVfRWgtYUtMUlhTZkFoOHlNXzNPN000cHVqOUdhVTJiQ2tfR2d0c1A5MTFLRXZDaS1mS2RJVlRYQzZ5cXphTjZmZWNGWE5RQkpLbnEtel9qRmoweUFPdk1OUS1GcThZUXlDcTZoVHo5YUZVQlh4WmctN3ZRblFuRHd4U3NycW5LVnlsX25xYzBoZ0k4X0xXR2h3WjNyd1lwU3F0Z3ZrMXA3eFd4RE5vcm1hUEE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41SWQxeGtXV0pWMW5adVVsakduaVk3Uk9YN25QWU5zQmtDdUZJQ3lqaE40OTRsT1B4ZjF0NWZsaXJJLXBjczZxRmlGSDlnd2RSUGhOUXBpM2h0dWVBXzR0eTNLbWQ2NmtaNWEwdFhQVEtQTzJINUE?oc=5"
     },
     {
       "title": "Fifteen numbers are enough for 4-bit inference",
@@ -299,28 +307,20 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTzQ1VzlxUFRncFYtQmM2b2ZOODRJbFBxNFV4MHVETVhWYW9fMDczUlgyQi05a015M1I3QTA2dk9jS2VCVkFnZTN5T2hVcXlZZXBUYTM2SVpGdlc2NWwzZTRhb25Bd3RxR1VXRXZZcTBiZ0U5bzFZRFZpTjhCVkkwV3pOMVBkbWJ2VnZXS0lVSzZDRnNVTXJPWmhVbWEwMGxiMWNBQg?oc=5"
     },
     {
+      "title": "Anthropic AI agents expose gaps in autonomous AI oversight",
+      "summary": "",
+      "tag": "apps",
+      "source": "ET CIO SEA",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLVVlQWxFak0wOVU5SEw1YkMzNHE1eUV2eXJ5aDYyS1BzYTBxdmRTeUMzamhVaTZVTkRiWElfczVkMTVybDNHN1pfdm5aWURKdlB4RmtkVzdLS1FiNHJOWkluUWRaTFB3Y184VHVYbDVYazdwc0xQZHNnN2dOU0lwSmYwQUl6M3VmNmNreGdCanVqV0hDcWJHeWtDNFlSVmNjME5RYTNKWUc3ay1feXJvLUZNd2JxSDdWTkV3eW1aNTBWTHhxR1ZLUTJjNFhMeWdDeHI5RXBB?oc=5"
+    },
+    {
       "title": "Warren's AI Data Center Power Tax Could Hit 1 GW Site for $1.75B a Year",
       "summary": "",
       "tag": "aidc",
       "source": "BigGo Finance",
       "date": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03TzhKWHZlYVROMWRDTEdwbnJWTHBfc3dMbjVCTmQ5MkdCWkswMGZ3dWg1ZEw1NXFlbXM2czM4RmJkWVI4SEpBTmZsTFJiUVZKbEFHMnRJT3dBRl9yZWdzY3o1ZTVsN2xBNHI3aFhhOFh6ZHBMVHc?oc=5"
-    },
-    {
-      "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027",
-      "summary": "",
-      "tag": "aidc",
-      "source": "Morningstar",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNk5KcG1xT2tnc3pOZzRGclRyMm5fb0pKRHZfUm9fc0FidVBCVGlVdHFEb1d5NGNJdndKYUd0amIySmc5YTl0dFdzOUQ1X0xxZjNSemhGWUtndmVfNTBrQV9HZEtra2JCbXNTYV9CTGVtTWw2blB6MXpkM1QtaFR6bjE3SC13Q1R1U1lmUEFLTWluY0dwb2hHYjdKOTk4bmQtUk1fVG1JTDJCY0NhTkJaTDNSMXRZbmZTVXQ0?oc=5"
-    },
-    {
-      "title": "hyperscaler capex 2027 guidance",
-      "summary": "",
-      "tag": "aidc",
-      "source": "Startup Fortune",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wM1NpZmRlTjJhV2wtZC1iU3poV1Z4bEk3Y0xCQU80bGtQQXNveF9mbmJaZExIZFZDREZGR2hxanZucE1hUlJMd0VMVV8xa3dMUGw5X0FkWF90U2R1cnBCZkVsMkdIbVVMOFU3U0k2dkg?oc=5"
     }
   ]
 }
