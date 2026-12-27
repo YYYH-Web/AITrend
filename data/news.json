@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 21:40",
+  "updated": "2026-12-28 06:29",
   "source_note": "Google News RSS",
   "items": [
     {
@@ -11,12 +11,28 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1NWdWhsS0VzTm1rWVh2N0dscDIxLXhHUGxWUDVXZjgxMTVVc2lFdDJsR3hCZ2RGYk8wcHcxYnhnUlJ4Yk82dFBuQVVlczhDbzRVVkpwTk1lRlVfWExIQnhfaktZcDVqVi1oQ2FUYVg3cjdCVFNPWlZlRllDWDRjSHAtT2stQWNWR1RGUEJDTW1KX01IYUE?oc=5"
     },
     {
+      "title": "DATA CENTRES: Alberta May See ‘Gigawatt-Scale’ AI Data Centres Under Construction This Year",
+      "summary": "",
+      "tag": "aidc",
+      "source": "EnergyNow",
+      "date": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHVkaGNLYmRZZ2NqUm1DakVZNjltZDVsaGJjNGtzai1jaWVxY2lYMjlpRndMNWItdHdPeEJyelFSMU1KTlJ1OTVWUE1TYW00N0NpNXZTZlNyZVZBTkpBa0F6T0JWS2JnRWJmVnJxNG4wV3dhNVcxZjBvaU0tbEpCTk5YY3huQklCN09DdzdwWnBsd0RfcUtjMDBLeU5HcHNQX1ZqZEdWeDE?oc=5"
+    },
+    {
       "title": "美國AI資料中心擴建受阻「誰受益」？華爾街點名「3公司」",
       "summary": "",
       "tag": "aidc",
       "source": "自由財經",
       "date": "2026-12-27",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02OEFqZDZvTDBaRm1GQXA4ZXk3ckhld2VUckJyTTh4NGJQdEdrZ2pHYkJSRmJGMmR1NFVjMDFTZjVoelpwVzZLQ25LaTVCRVZOZmpYUTZ2ZjhocmNwUk5J0gFkQVVfeXFMUFA3THMxM19nOS05dW9YN05lZXA3dGQyZGxyeE5Lb3ZhOFNUT2lCejZjSWY4X1FaeU5YVTFxd096U2lEVVBJSlpKVVpGTDFHZlc4bGk0eHExc1ZYRjZPTEM1ZnB2bg?oc=5"
+    },
+    {
+      "title": "AI資料中心、自主移動機器人雙商機助攻！「記憶體模組廠」品牌價值年增38% 成長幅度居本屆入榜品牌之冠",
+      "summary": "",
+      "tag": "aidc",
+      "source": "Yahoo股市",
+      "date": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxORUw0QVNHclpjWTE2Z2FoaE5CdWhfS1JnME1JTFZUMFpfMEdUbXVDVUVMSzdZbWtVUVpHWlZySDVOeldrOThHN3d5MzBSc29FOFZtTFFKV1J6SWpnTTJIWmh2NTY2VThYNVM3bTd4eFNsdFMwZXhaMm90R1RfZFl4VlJycFpiUjJjZDk5X3A2WDk2SUxPLVJxYV9PaE5ieHI3QWl2Wk9WaGU4SWtXdGFiVVhmd0sza1RWM1dCNWkwWWdxWWhKSFl6cjdJTC1sYXVFOXdtRUwzWEh3WENPeGludEhLTk5MelRaQ09hMlNCSXNoMUtIZlRucGdLMTh2TzE4aXlTNjZMVXFQemRFQVlLOG9DSEtsMS1wdFJHUjl1ZVM1d3IwMExPR1R3Mkc4M2ZQcUd6RUMwN3htSTZZaEc4Yy1KWVI3ZE1aOWQ3bmVtNms0WlczeDFVTV8waWVHYk05ZzZZSTd0clVJSDhzN2JReTA5QVdfdHpGT25GeDcyQWxFcXl1UVB3U1J2SjlleDVHNXNxNG5CV0tKenlyUXVXV29BRnRDUFcxa1B3Q0RHakREUHgzdVA4OUhaYnRieGkxQUR0bk5MMnFFcm1BVGF4bnRfNG1ocTEtcEZEeEpNRTZTZWtBTm1ubTU5ajZjWjd2NktoTTlRXzlmTER1a21OMGJrUEdNNmt1TTNLZTN3U095ZHotYkh2NDYzWlk2YUNtWk5mVkFlMXFCVHVsQXhSLURyZkVBSWZRbS1nSTFoaURVZW9SeVM2V056cUhsbEJsb0E?oc=5"
     },
     {
       "title": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips",
@@ -27,20 +43,20 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYmRwT1lEa3hRSG4zWlE4VF9qWGpyTFRTaXIzMjc4bTJsaG1LamZrQnBSd1dLYWRNd0tKZUp3R2F3NXNBb1lTOWlBckFpazV5R2RGSkZYY01DT1Nncnk1ZjJ3LVg5VzByRlFIWlVhVFZxOW5OUjRvbGxSWHNQank4SnpKeEp6QzBxeTlqV0JnOGdFdEI0SlRtMXNCUUhyTVdHYkY4RFRPSk5kblJKUUQ3UFNycXNGRm9KcmpYWjFNWGEyaHV3TWwyMlRQcWNxWkM0OWFMTg?oc=5"
     },
     {
+      "title": "Everyone is Agreeing that 2027 Added AI Build Will Be 50 GW and SpaceX Will Build 10+ GW",
+      "summary": "",
+      "tag": "aidc",
+      "source": "NextBigFuture.com",
+      "date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVzdQN29zemR2T0p1QTVCRWRzdVdEeDZpR0JwaElQb055dldFOVRLbUo2ZmhlTC1VUE5ZSkZxOTJYbDR5MzRKN3l6QVBHYkV0bnlHakNiUW82VzBhTkZfbWMxT00xbmwyb0lNTmVpREtncWFiRGlnQjJSVGUyZUFtOXhBNUNLT2pPa1c2eGVlNFlBYVNHNVA1UlFZTlBuY1F0SmMzZzJJNnByZHdacVRaOTlfdVNfM29WQnpkX0hfLWxQdktFdjVhZlR3?oc=5"
+    },
+    {
       "title": "伊朗揚言摧毀美國AI資料中心！航母、能源設施全列目標油價再拉警報- 國際",
       "summary": "",
       "tag": "aidc",
       "source": "工商時報",
       "date": "2026-12-26",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45YTRnVjIxdVdMaVJTcGtjS3RFdExNeFZKNDhTdU43NHJZTm8xdmpiamwwNzl1d2VmcXhRbTdRTnJOVzNmTHk0ZnFrTW5ocGNjczY3cm9faEJnTTd1YURR?oc=5"
-    },
-    {
-      "title": "NBIS, IREN, MRVL Stocks Rally: Nvidia Vows To Keep AI Financing Flywheel Turning, But ‘Disciplined’ – Analyst Calls Neoclouds Its ‘Biggest Sustained Bet’",
-      "summary": "",
-      "tag": "demand",
-      "source": "Stocktwits",
-      "date": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSGNXbGNZUlVhWWdvTi1XVEVmZTlDcF9KdlU3Slh5TlpMYkFqQWlXQ1o2QWVYUzVmdXBwYmE1T1ZXamdUdmN1TWNBU3dYQW16TWFRZmhjbjJQZ2JTV0FzejJzaUZQT0gwa3FjZ2xEZVFySUsxSzh4T0pVZ24yTlVHTGF2eUIzcHFPbXNKT0hmM0NnYlpJQlZzQjdJYWUzRFBsQnhMN2NPVUdjR2Y2UVY0VEFIY1RsdkE2SmV2UUZUQXNILTdnQllIbDdtaFJvbmFUVEoxUFVLRmtTWURjUjA1Y2s3YWZNeHA4aDZmYWk4MXRDYWFqYzJSLVJCRTdCZ0ZLcXVkbURpY0hlVG1Gbm9rTlBQM2lHOEFOcTUybzZ4c0NVUVNLbXFFYUZEVlA?oc=5"
     },
     {
       "title": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance",
@@ -51,18 +67,18 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VUF3VnZ3dzZ1TVpWeW1KV2lkTl9rZm5fcWpINDdQWk53MHoyTTFaS1llX0RXWWo5a1N1Y2ZHODRvOWc4WU5PWkxoYmpDakdibGpOSEE5QnhSaE5WMExIOHpuVFVSdTFpQWc?oc=5"
     },
     {
-      "title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending",
+      "title": "AI Market Correction in 2027: Could It Trigger a Crisis?",
       "summary": "",
       "tag": "aidc",
-      "source": "Yahoo Finance",
+      "source": "Eurasia Business News",
       "date": "2026-12-25",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQWVuZEVrX0RrMy1NbjluQW8yTThwaEdHTTFPRndmMFp1WFdBTWlSYk11NzZ4bVAwUTc3bTZocG5EUGEweXZOelRsdHZvVXEza29lcXdDUWVkeklDZHhfMUU0NzdpckpYekRCUDU1eWdLWUJyeE5rZER4MUlQY0d2YTJXcVJaaTFpSWd2bENFZ3d3YnZKX0xPZ0xsTW92Rm5H?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTUJ6ZUN2V01oSXJyUlE0YmpSS1dqRm5Td1BIN0NVbGtkMy1TM1NpVFZXMXVYSjZtWWVRZXRoN1VxNFVTZWU3ZEtVbzZ6LXlDQ3NOUmdpUDNnUmtVT0pDb1pZQTI3Q1F4NTNIOWp5d3dJUVo2SG45RUtQZ25ULWZfbkFBRm5uV3ozbC1iOTFWNjVYVmxa?oc=5"
     },
     {
       "title": "AI資料中心進軍公海！美新創擬部署數千座 環保難題有解？",
       "summary": "",
       "tag": "aidc",
-      "source": "udn",
+      "source": "UDN",
       "date": "2026-12-25",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xd2lHaGtiLWwzdThwUEx3XzlsSndiZGZqc0o3RDh6VTlPdmM5NXU1SGMtWUxLOFhUUVBiTjd4cmtlUU9RdFNGNEpSREMwenlF?oc=5"
     },
@@ -155,14 +171,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUnhKVGlLVlIwbk1VcHNlX0lZeWRoNXVVUzZWTmV3NnJxdlg1MWFVckNOWVAxZ0k1TllZWHNmbkRXVVFlQV95MjgwazJPYldOMkNyNTF0N1gwWmdrdmYwcWxjM1FhOUptbnJnVG1vWUZvZWJFVlB3blh6Q0dXbVN0R1JtRlgwLU9RcTF4dFlXOGp0TmRIb0lGQUQxWThPamhzeE1ONnFEUldVOVhWR3c?oc=5"
     },
     {
-      "title": "STMicroelectronics Unveils AI Data Center Optical Engine Platform",
-      "summary": "",
-      "tag": "products",
-      "source": "THE ELEC, Korea Electronics Industry Media",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jYjlxRkFfWlF2dHNDZmEyME9LRWxjQjVrNTJxQnBjVEd0dkllQUJRZkdCQnU3NkN0MWk4SU93VzhLX2NBUWxhQ3RLNmpKX0hzLS1NYXR5aUd6UEJIeFpzZ21wb2syLTQ?oc=5"
-    },
-    {
       "title": "Nvidia's Jensen Huang Eyes AI Infrastructure Expansion Into Space",
       "summary": "",
       "tag": "products",
@@ -187,12 +195,36 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBONTYyTkJ4dzFRTXVPM1B3ZnB0V0U0NWthbFJuVGNrR2Q3ejFqNzg5NGh4WlFaemFnOGNPdTZXRjM2V2NpeUw5TlRpTXZ1YVdieElpTjZzSEdMY2dFa1RrbWFxZG9Yc2NjcFE5dzFEcGR3b2c?oc=5"
     },
     {
-      "title": "Meet Zela: The Humanoid Robot Bringing a New Era of Entertainment to New York City",
+      "title": "San Jose robotics startup builds facility where 400 humanoid robots work around the clock",
       "summary": "",
       "tag": "apps",
-      "source": "NewJerseyStage.com",
+      "source": "The Business Journals",
       "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRVdZN0E2cFd0NlJWTTNEYVhmZkc2ZVNmSWRfeXBPLV9reEQxVGNQNzRyMkZ0dGtiUEFjZzVReEtZTXNoUW5BR2ZFZ2hGbUtxS3BaczZDNlFXYWlScHI0RG51OHkwaG5nY1psRm5hRDdhbVZ4OE8wWGJ3NXN6ek5mbEFwTm5Yak5XeTZuYW5xNEZ3aFBsMFpwcm5tQUtuUXdOZWRpdGRIcjMxUlJ1alZQcDVTOXBBR2VTUGdBQXkzTmRyUmpXUkxjS1g5SUM4dHM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGdFbVEzczN6ZG9BcGdzVWdDa0o2ZHQ4bWZKcW93MXgtQTlaNk9KVVFkTHd6TlF2TXZhQ0gxcFRXS1FCdlF4blFNX0lCRG1mMVNsOGpYWU5RdjFycXVMeU5FdUx6SU05cUs2dUNiNkQ0czdqWWhWWHlqM0MtSV9ocnF4amtPR3pQWUkxcy1tWHhPYWdUUUE?oc=5"
+    },
+    {
+      "title": "Huawei Cloud targets enterprise AI adoption with Agentic Cloud strategy",
+      "summary": "",
+      "tag": "apps",
+      "source": "Gulf Business",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTF1TFpFbUZoa3ktTDdnX09iOE52SFhPeEd1clNmUGpiUTgxWU1pZlQtTUpHTndnNEtwa1RyMlJfSlJKNldQZXRpWWRRV1RxVkI3WHdMbHFqSk90dE5rRmNVN25aQnIybjRoVWIxQ1B0WmVVUktJYW5yOHZJcVY3NGJKZkZjTWlXV1oyNFFPdGFwaVctYXA5Y1NOVi1RenFNUGxTU1ZCdEJ1Mm9YRXZZYTByUEpCVjQ?oc=5"
+    },
+    {
+      "title": "Crystal Ball 2027: Why enterprise AI will demand a chief governance officer",
+      "summary": "",
+      "tag": "apps",
+      "source": "Smart Industry",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbjlTSm5GNzRRWlRYd2VUSDVZM3BCY0NzdXJOTV9JWS00UE5VLVB1enpoSEdxWlFKN3lqVjZaYlVMQW5JdldrczFiOFNWNlVsck5XRkFPNHZNbzl1S1F2MFdPZjdaTXdUUVVMNWJDWWsyQzZycU5aa3J1QnItWEY5VVFtOWEzVDhxN2dIOGdtbUdmVlF6cVNtVEVDZlpDYlBMN3lpam9Ebm91alRLSmlLZ0dDd243RnJFaVA5dmtPLUctc181eWNaS25hT0JpYllQd29N?oc=5"
+    },
+    {
+      "title": "PGi Partners with Denodo and Tableau to Tackle AI Agent Adoption and Data Governance Challenges in Manufacturing",
+      "summary": "",
+      "tag": "apps",
+      "source": "Yahoo Finance",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaGlCeGI0ZG90T2dQRnJBLTljZWIxaGh6NVNuYllVcjB1X3FBZFl5R3V1Z1BXYm5BWENpVEZDM1ZsV09zY2ZsMzhNUHdUMVRSOXN1NkVYU29YX09wX0o4ckJsRDF3cVpoWWlMZlpfbDZoU1NfZ2haQ1MxR0Q2U1FKUkkxckNZZ3R5ZnluNDU1QnlZMXp1Zkdpblk0TnVldE0?oc=5"
     },
     {
       "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity",
@@ -211,14 +243,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUdMdDNGOVViV2tXVEIxMUM4cFhOTGptVTNNb2FwWnhRQXNUbzRkNnh6Y2lsS0tPNXpuWmF0WGNEWHdUMm13NUtWYWdQcDFhT2xrdXpwekFYbWpaMEZVeDhYbzE0NkowYXRhcHdycXZ2TjJpQ0pqZmlkaUxFTjRUSDNJOXNpSnVGeDEtZFptWE1HLXRPdWs4VUNvNS1qSDdqUnpuRk5vVTQ5Zw?oc=5"
     },
     {
-      "title": "Europe’s Biggest AI Data Centers: Where They’re Being Built and How They’ll Be Powered",
-      "summary": "",
-      "tag": "aidc",
-      "source": "Channel Insider",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUF5M2s1Y1FGSHlYd1htcE82dXdnVjdra003U3FhTGN6OTJ3TngyVm9KbWVydlNqRGQ5ejhoemVyOWJyNEZXcXBDZDRuSlJFUUYzSTZncldsei1tRU1zS1JsVkpjcHBDUDhTcU8wcWdZQ0x1UnM3cnB0N3YzRTdKdkNJSVVjbkpQOHlXcHpjR19CQQ?oc=5"
-    },
-    {
       "title": "2027 Market Outlook: The Year To Build Your Hyperscaler Position (NYSEARCA:SPY)",
       "summary": "",
       "tag": "aidc",
@@ -233,14 +257,6 @@
       "source": "TKer by Sam Ro",
       "date": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwNWprem5INmRqV0c5azhYTHhiTjNxd1kwSVJHb2FoZmRucXNSNjVSWXA4bzdoSzV3Y2JBdkZYVmxNZ2FXWmF5c3E3OGh6MjJCbGZBaWk0RUtuelZWdm9ZMEFWcDRyUU1KdmFEMHhHZFN5aV9IU3Vr?oc=5"
-    },
-    {
-      "title": "美國AI資料中心加速轉向加拿大！Meta微軟搶進 多倫多卻祭禁令、蜜月期恐不保",
-      "summary": "",
-      "tag": "aidc",
-      "source": "鉅亨網",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmZmJta2hhUmJLWWpNcXZjU0tXU1hvUXdfMzk2R185MnF5Rm9RWXhpT3F4RGt2dTgyVmhsNXYtUndRMGZqd2t0MWJ0dw?oc=5"
     },
     {
       "title": "OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand",
@@ -275,6 +291,22 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOV82a0toaG13TVRBLU5MOVZXejA5QWRBMjVuR0UzMERyeDRfbWNMcHJmeXdNUUR3bDVxLVBPMXAzTmpNcjMwQjRkMXp0b1dFOTdieTlGZDc3dzRFcFFfdlhzZm9na3VHYms5Q09HZ0c0aUZ6LWUzR05ZVWF2OXNHTzRSZzBuY1V2X1RWaHJCMW00bHZSOU4yT1NtR2EyUFEwZzdzRQ?oc=5"
     },
     {
+      "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario",
+      "summary": "",
+      "tag": "demand",
+      "source": "The Motley Fool",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVRvWXpnWGd4cURvSzZfYW5YT09ibkMyVG9rakpSM0psRFJoZlBRaGUxRFVfRWgtYUtMUlhTZkFoOHlNXzNPN000cHVqOUdhVTJiQ2tfR2d0c1A5MTFLRXZDaS1mS2RJVlRYQzZ5cXphTjZmZWNGWE5RQkpLbnEtel9qRmoweUFPdk1OUS1GcThZUXlDcTZoVHo5YUZVQlh4WmctN3ZRblFuRHd4U3NycW5LVnlsX25xYzBoZ0k4X0xXR2h3WjNyd1lwU3F0Z3ZrMXA3eFd4RE5vcm1hUEE?oc=5"
+    },
+    {
+      "title": "\"AI Central Bank\" Nvidia Plows $70 Billion Into Investments This Year; S&P Downgrade May Prompt Tighter Spending in 2027",
+      "summary": "",
+      "tag": "demand",
+      "source": "BigGo Finance",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41SWQxeGtXV0pWMW5adVVsakduaVk3Uk9YN25QWU5zQmtDdUZJQ3lqaE40OTRsT1B4ZjF0NWZsaXJJLXBjczZxRmlGSDlnd2RSUGhOUXBpM2h0dWVBXzR0eTNLbWQ2NmtaNWEwdFhQVEtQTzJINUE?oc=5"
+    },
+    {
       "title": "Fifteen numbers are enough for 4-bit inference",
       "summary": "",
       "tag": "products",
@@ -289,38 +321,6 @@
       "source": "GameGPU",
       "date": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcjh6cWdiU0JzcjE3YWwwZ2hyUkFPMU1JMWtON0cyczhuX2JRZFFSLWdwVjlrZmxQR09QYk5FekhwU1E1T2wyUGhoNWMzT2VRLW1Xb2xfUGRrRW93Y1lPaWdHcDlZWUdLYUdyR21MVHZ3Q3NDR1B4UU9BSEZWYmJ2dk5iMmMyVEVjX05WNWlUSmtXYXctOC0za05ma0l6TWpqZ2VzOV9hc0ZZUQ?oc=5"
-    },
-    {
-      "title": "Across the World at the Speed of Light–How AI is Reshaping Global Data Center Interconnect",
-      "summary": "",
-      "tag": "products",
-      "source": "Dell'Oro Group",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pYVhETGlsRzdTVmxuaUszRFVqRkY3d0hBbVZJTGlxSmJ4N0ktVUtGLTdUTUNkZnIzRU11NUgyRG9EV3JUS0VjVWVsNFg2QnVOaV9vbXh2SU9vNEhqSnh0VFJxeVEtTzZQVzJV?oc=5"
-    },
-    {
-      "title": "China shows off helmeted humanoid robot soldier, but real combat is years away",
-      "summary": "",
-      "tag": "apps",
-      "source": "South China Morning Post",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2phMjg3WFJxcC1YSXNzVlNzWDFVdnZXeGpmeHRsd01FSmVuNEdTWXBwSDNKTms1SEF5Qm04cVRuZFNBU0JmZzNhRmxpUTFncEVSYjZRZGhlS3JhTWRKekk2ZHpaV0JLWEloOC1IaVkyT2VIZXlBdzJOMXduOHN2dkpmUUNZaElEXzhGOGN6OW13YWRvSVlSOTN6U29NNkEyWFR3bDJCUk9McEpVOG4yLVpIRk1WdWViSUhtSG5qSUPSAcABQVVfeXFMTlZPZU5HUzM4ZUF4VnFCWHpDS25YRUdJR3FteXNiMEFqSVBfOUZZUnIzZ2ltMkVKT0g5Ql85bFVyaUljOUtpWWswZkVQZW0wUDZtdWFPdWp5bFpJMG1Gc0xaYkZmQ3JTYnF3TkhhZi0tMmhqODMwZVZ5bjk2ZFkzaUo5cnl3NkEwdmFTVnRLYTJsNkEwaEMycDFzemotRmVfRXFRQWtlTk1QYzlvRDZmSkJlS214eGs5TnZReHNkUlFS?oc=5"
-    },
-    {
-      "title": "Europe bets on factory know-how in AI robot race against US, China",
-      "summary": "",
-      "tag": "apps",
-      "source": "Reuters",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5"
-    },
-    {
-      "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
-      "summary": "",
-      "tag": "apps",
-      "source": "CleanTechnica",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc3R3UXY4NXcyblE3YURhRGIzQWRXZl92bS1wZE9fVHBxc0F5X3VDakR6TVd1VTlOc2YtcHZsQ1pnS1Y5SjZTY3NhcDZ2ZVF3LVNLYk8ycXo2UWQyRlBuS25sZF9MYTF6UWlRNWZmWkIxaWhEMFpDdjFxOEY2b3BUNGFhcFJ3YzN2SWFTeXk0dEZCc0w1WTAwWEhFaDFUc29OdVJwM2VSd0hIQTFtNU1UTGtXeHB2YXBpMFRfeWQ2UzRCdWxab3A0UHdOcDFEYkF5SVVXd0FVV1AxY2d0UlF0TFV6UGI?oc=5"
     }
   ]
 }
