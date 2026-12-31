@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-31 03:45",
+  "updated": "2026-12-31 14:54",
   "source_note": "Google News RSS",
   "items": [
+    {
+      "title": "Beyond Nvidia: AI Chip Competition Is Rewriting Memory Demand",
+      "summary": "",
+      "tag": "products",
+      "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVBGcWpCamRycUJ2Q2ZkeW9tNWk4SHMzcE0tWUZoN2M5ckVlVDV6Rm1DdDJ6NTFxZU9pM1lQcHdtSkRCaExSN1VfcXlJT1F2TG05RFNoRy1GMjRLbklZX0JQWjM0eFdsdzRvSjNIbmQtVVlTblZ4bnlXN0UwaEZVbQ?oc=5"
+    },
     {
       "title": "America’s 2027 Data Center Boom—Map Shows Major Projects Starting Across US",
       "summary": "",
@@ -9,6 +17,22 @@
       "source": "Newsweek",
       "date": "2026-12-30",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUNYQmsxN1A2b3ZBY2pEbEx4cEt2MGFlUEkxakJ6NzRLZDRaNTJxVG5RVGVILWNmRjhscDFUZG9VMmJTWnlJSXdQS2JmVXA3T3hhRFYxRG41a1E2WThLZU0yUS1zc1g0by1KRU5vYlhQNmQ1dkdEcmUtUHlMOEtiNDJ4WV84d3Bza1ByUnVOMklKN2lhRDI1TnlFYk1Sb3gxbm1EcHhUdm1DRWdG?oc=5"
+    },
+    {
+      "title": "NRG Energy to build $3.2 billion Texas plant for AI data center",
+      "summary": "",
+      "tag": "aidc",
+      "source": "The American Bazaar",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3hXT09CTU9NdGJXSU9Sa3FCeTFkeDZDeWZldzFLRTFpV3dZRzhfR2FqbHpwV3hfYTJqRHFtRlJQQ1NVakFwa2tGLVI4VC1HTGFiZWNSb1RGT1dkbUNiQVpLTjR6VjNkSlpkU3Z2QzJfaE1PZ3M1eEU2VUw3TWR0N1ZTZVVHc3hiaTF3X3A4SkIxbW03NnotYTJuclU0S1lBX3dVTzlxOUxrNFRrSmp6LWlDNEg?oc=5"
+    },
+    {
+      "title": "IREN (IREN) Plans 1.2 Gigawatt AI Data Center Campus In Texas",
+      "summary": "",
+      "tag": "aidc",
+      "source": "Simply Wall St",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOTJOeERxbjd5a2hvOTNZZEdpdjVzcFZKd05INTJtYlVlV2d0eFZXRXJzR2t4cUJSVk9jdDVxS3AxNUVNMXVzUVBOVm5MNElfdU9rR2N2SGlIeHFSZmFZd0VGdmpLbWJkQmFIenlRNURULTR1QWR5dm1HUk1aYmZTMnBLa2NxSjRhWGpYZ01kY1YwVmw0dkRUM3FzRVBZYWpZNVA1YlhnN0tiUXM4X0ZFVXpka2tkYmg4ajhZQWFR0gHDAUFVX3lxTE1hVUg3NDRtWG5KRGIyaThTSWtsU2JyN0xTZktnWlc1Uks3d3Njd1kyTXNPYXdpS2tWYVQxTWRqY0lYN2JscGFkN2JFSmR4d3BVSjRwMFFsSk5aVEZPNHpPOW54ak9rRXZlMDh0RkpmVjZCS3d5Ml8wMGpOMnB6VURCMm5vVjdBb2R1dXVpampubUEwRGpucUVUaGctdHFBODVBaWJObVFsQ3JvV0JnS05SZXQzNExLNWpsYTAxbUZBNDZKNA?oc=5"
     },
     {
       "title": "AI Token Prices Plunge 47% While Hyperscaler Capex Heads Toward $1.2 Trillion in 2027",
@@ -59,12 +83,12 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdllLckVUSl9INHh5TTM1RUdoaS04cmFLVVVfTW04eS1FRmVmVVFpajcxM3pRR2JGQTF3U3JscEFvYVJkb2Z6Z0JtV1FsLVhxMFNndXpnT0ZUQzFCTi1aci1UdDF4cFZkUkR0cldxbjh6OGJ2aFZnQmpNYmh5YWdwLUpEVnhpWTV0N2VRZ2RCb2wyaGhJbGpybjBIdWZyZTFZUWRUbEZ0Ym5vNE5BMlg3RWw2ajZIbjlYa1kxOUdTaTJvUG5DU1E?oc=5"
     },
     {
-      "title": "Nvidia’s Role as AI Banker Faces a Test in 2027",
+      "title": "Nvidia Conditions Its Support on Neocloud Computing",
       "summary": "",
       "tag": "demand",
-      "source": "Morningstar",
+      "source": "Brief IA",
       "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfZlBQWWpBQ3JpZE81VEM5UEF6UHRPb2xZWV9VT3NSdEFBV05leFEteC0zUURaUmE0RUp1dWdrOWh6Rk1PNjMtYk1pMDBuNDEwZU5KNlh4cU5CZTdUdml5d1BzV2xEbDdSRGk2UmgzX05oQmVjNnYxc21RQzN4dw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONURZSEpFNzBNVUxNcHF3elRXMTRrVWdEcGRGUmxmVTQ2bWhDNGxvX1M2TVBwcVRGbDhsQlREdUc2MjdaOTd3dzA1QmtCLVdNZzEwdnd2U3RYVERlQWV3eUxoZ3diOTNvUzl0cWhadGpHWXdUcEFhb21hRDBFeVRQUmdjMnM2NUNOd2NUZlpIR3lVQQ?oc=5"
     },
     {
       "title": "Google Expects 2027 TPU Output to Match Nvidia; Rubin Chip Lists Nearly Triple Training Peak",
@@ -73,6 +97,14 @@
       "source": "Tech Times",
       "date": "2026-12-30",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOak1feGdjYzNnQkROVmtjQUJuZmRpNnI2ckRyd0RqX3RBY1dKUG9BemxDRmFWTW84RW1BWHRlTmxveG81QjBEV1hWVF9PTk1RM0RZY29td0tyaEpDT0hqcEF2UmxjQzJkaDI0ZXF5akVlajJENmktVlNNcWVXNjRNN3FOcWdYUUxja2t0eHB1djBvaC13VDF4bW5HRFZTa0RzVE0zS3JsNUgyN205UjN3UWJRcHJnVldCOUhnRDF0Mi1VNk85aFBCQUNmTjBYd0Z3d1dzVHJjd3VmVUE?oc=5"
+    },
+    {
+      "title": "One Bottleneck Reveals the Next",
+      "summary": "",
+      "tag": "products",
+      "source": "Brownstone Research",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM1hGbFFwMDhfNzZOemV6TFhfc1ROQ3VnYTluZnBZUnJWdHV3WTdGc0tkV3RqaWhSQkpRVDlneDBROGV4eEp6M2lPbGQ0OS03ZWV2LV8tUnRQNWNPaDJ6b19YZkdhVXdpQjdCSHJPUEVhRzFJUWFHTjZqbkFjbGFiWVRsWFJZbmVl?oc=5"
     },
     {
       "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
@@ -147,6 +179,14 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUZxR0tIUnZTUzJSSDhqdnN2WDhPaGN2cEYtUkdGQzhrc0s4Tnpoc2hzSkpOLWdSd0NCU3Uxckw0cVBDbll1c3ppM0dtakN2ZGxWQTdIaG9ZU1R0c0RxRExxbl9ZQzBibkdtcG9CY2FPNHdKZ3pWSDFNWXdpMmthSmxQT2o4MFNmMkZqMUNDbFdraEEyaF94bVRjV0pwbzBuVXlFZmFpeUtpWlpEOW1qNEZMTGQ?oc=5"
     },
     {
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "summary": "",
+      "tag": "demand",
+      "source": "The Decoder",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVNGZ0Q1cVdpQUY4cTNnU2RaTmNEUnhaTHRBVUw2TWVudVlTMzRacmhFTzZoVTBPZWpXS1dIQjZTRlBqNk5rM2hfcjZ3TWIyemdMVEhQZEYtRE9fbHBuS1pwNEdjMm9TeDkxUU9CblpoN2JpRkYwTXRGZ19GSnR6UGNURGppeGp4Q0Z2LTlpUDk0Nm1CZWU4MWtaU2JMZFh0c0N5eTBLT0lYdUtR?oc=5"
+    },
+    {
       "title": "CRWV, NBIS, IREN In Spotlight: SemiAnalysis Sees At Least 4 AI Cloud Takeovers In 2027 — Puts $500M Floor On Deals",
       "summary": "",
       "tag": "demand",
@@ -169,14 +209,6 @@
       "source": "The Columbus Dispatch",
       "date": "2026-12-29",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWXZiMGVQVUI2dkNUTENDOWs1UHFuc3ZCSFp4cGxQZFRacDREMEh0SFRMM2kwMVhITkwzTHZqQkNFRnZiSGRITXlHei1NdTFqMk1kYmR0Sl9RSE1ZclZxeWdMNFJnbEZoNXE3bnlrelRlbmUxaHhaaDM0REp3Uml2MFptLTR0LWxKSkhmZ2toVjRTQnZFeGpEOWg4YkZMdFg5ekVBUjdmc0xtMmZMZlZoZlF1RW1JamhtLU1jYmpUb3BUVXhsbXFLMnFDYWtMY1pNOV9CcFB3RVBHcWp1OHRKTHJNcw?oc=5"
-    },
-    {
-      "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
-      "summary": "",
-      "tag": "products",
-      "source": "TradingView",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZXZsNU5uRGRYc0oyVkhTUFM2TXZ1VXhRMGtpenc0WU4zRlJSb1k0bnJxUFI1Q2RnRGNhQktLNTRTNnBxbENYeXdhbE1Tem9SQ0VNa1ptUlhMempwbW9PSlRPQkhiVHRnR2RTTkF1eXJ5SHlmeFFYekdKTDZnQWctTE8xT2lsOTlRRnZDSTU2UFpjU1I3SUl4TVJ5b3JTWFpteXRsUWZPWTFKZzJJVERPYzVDN2p5dUtZZnE2N1A0OHF6TGdfbG9QTVZtOUh1N2NwTi04RWFHZTc1enZLaUZNQm1DQXpzSURmSXZZNkdkbUVDbDl4VXcyS2Y2QVU5Zw?oc=5"
     },
     {
       "title": "Nomads at the Frontier: What the Data Center Industry Still Has to Figure Out",
@@ -227,12 +259,12 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFhqOGxCRDRfT05HU2d3UWczY1pGM1NuM1pObGhzeEpNNkViUGJKNnFrYnZQTzFHd0JKa29WUVRTTHhVd2tacWphZ1B3dnVIV0FsX3AwSlhMREhreG8tWjVROURDdUFtY29lUDVpQklPUlhkWVpsemN2TGxHZUthQnJsUmR3YkVodGE1Y0hPLXJtWTl4d2hxMUVTT0tGc1VXXzBpWUZiZGEyVXlW?oc=5"
     },
     {
-      "title": "Video: Humanoid housekeeper robot takes out vase, knocks itself to the ground",
+      "title": "Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today",
       "summary": "",
       "tag": "apps",
-      "source": "FOX 13 Tampa Bay",
+      "source": "The Motley Fool",
       "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ0c2dm85SmNkbG5KNE54bVFuME9McjlNWWQzcE0wRkRsbzZzb2FxS3R6NDNaX0lmMGE2Yl9mejd4Y2FkX0pRQnJHVVE4N0Y1TExlWmN2My1kZENMU004dkozNlBhVmxwWjFUTjkzNG91cTh1eEhxMGU5U2IwOEFwUDdDU0JoSmdjX0NvS0lrcFE1RlRwZ05fTDVvbDJnbnpa0gGmAUFVX3lxTE5Ib09zd1hkN2FnT3hXaFpzVGJNY0F0b0F2YTJNdDlSZTVZVWo2UW5tcWc1N2p6OEVpTmpyaWxEai1zX0JIcGxjajFzODdBWGdIMC03eUpKVTZySFhVTHdzLW9xTVpDSVZXQUtERHN6WGE0UDE4Q2JFRE02aVZpcHBieXFNWktvYVBhSXh0eERmREFURHhHNmR4ei1RMzZ4ZVlNNlBTX0E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSlUzLW5CYnBmRk1NTEUxX2RlOGxZY0VkQ1o5S25iRmYzdjFOblo2aE5MM2l2MWpuNWhqUkZRd2ppSzJ0TXg5UmRfVm9XUURlTlFlMGh6UlRFcW9XTHFaYVBSUWw1Q0t1RzhLbFFFRlRyakZBeHFzTkpaRmxRN0trbzBHam1COU1IbUlueGZXM29kR2trSTJYRmpoXzdWZzJWNnU4dVBKYWhXQkZwZFZuNWlsVm9yQ2xVb2Jma2htblI0dw?oc=5"
     },
     {
       "title": "AI Agent Adoption Is Creating Traffic Patterns Today's Networks Weren't Designed to Support",
@@ -289,38 +321,6 @@
       "source": "Yahoo Finance",
       "date": "2026-12-28",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPejB4N29kYmZaS1hZTVJuZXhSbkh1QmV4QkJRN0JWWmdFd29XUzEzczdDREExMmdGNlUyOHFLSVFudVM2clBMVHFKOUtRM0ZRRUd4OEZhWnQwS1N1VURFc0E3ZDVsX1d0SnJCSWd4bmpScFhycUIyYkxIWmlVS1VNcXU4TXNxWjRqUDFlaE9rV29XQ0FSSTloSnJ3?oc=5"
-    },
-    {
-      "title": "OpenAI misses internal Q4 revenue targets as growth slows ahead of IPO - report",
-      "summary": "",
-      "tag": "demand",
-      "source": "Seeking Alpha",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaGozUk5TaDVNR3Q1ZWxQNXYzS01HSXJ5MWt0X0RvMFU1b3Y0SW1vWUpPRFNCN2QtMWdJdmRSOTU0YTNGZWNuTzd2bFpaWTFseVlQWHp4VmtzNGdLLUdQRjJzbGZSdlBuRlY1cHd1ekZudU5ZcXlaeUJfTk5ta1BSNFJoa3AyeVdGd0RoSklUVm1IelVrQnhIeml2X2pud0JGQVhQUkRCQW1HQm1kMFB3c0R5TXhGNzl6?oc=5"
-    },
-    {
-      "title": "OpenAI Focuses on Revenue After Missing Internal Targets",
-      "summary": "",
-      "tag": "demand",
-      "source": "PYMNTS.com",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbThWVGd3YnJTWlZkM3l6NjVPcjRmak9ZY1V6Qld2cXZwOUg4cE9yZ0RRaHBHZTJJTEMxeENEZW9Bci1iQ0wyZ2RWMTN5VjlaTHlUN2FyNWR6eTJyNmw5b0ZnSkxFU2pCNEFKZEdjaXItWVM2NHRYUDNyYWIwUFpEekFOeFA5Q0ZZcGlOdGdnSWFjUmxNNGhsX1VjMFp2YmRYaERwQWY3VDJ4cUcweVM3dA?oc=5"
-    },
-    {
-      "title": "OpenAI’s rocky road to IPO",
-      "summary": "",
-      "tag": "demand",
-      "source": "Financial Times",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazk2SDZhRG8wclJHRlFPbzRNc1ZKaVBkdHRLaFVTMXFjdUlXZHBjSlVOUG5GN21MdlRKd0Q5VTlvUGczV2x6Zk5HWFZfbGFQSV9IWHRaZFhrUS1YejltM3F3dER6TzVDcnlhNVJWMS1TcU5HOHJSWHdtTFVMVi1QdnhqU0c?oc=5"
-    },
-    {
-      "title": "\"Money Is the New Bottleneck\": SemiAnalysis Sees an AI Cloud Shakeout in 2027",
-      "summary": "",
-      "tag": "demand",
-      "source": "24/7 Wall St.",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFBXaHRVRzM4cVRhVzQ0VUFQdVREcExrcUJxcU5ybzZudUFYVE94ajRWUjBWLVlsU3phSWdQcmRtOWNkbkxIMmNESkdJUllhNlpoSUlYcHYzUFVWZm1WSU56YmtvOWlrZVI4UVB2eV9lZkRoNnAtRHFIN2dWM0J3VVdjUnU2R3BhbVNPZ0p2YlplQmQ4SGwzdWRGSGxZUVpIZTZLTEJ0cWxJSUplVTNjVW9FeDVZbDVmN1E?oc=5"
     }
   ]
 }
